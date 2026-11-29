@@ -1,18 +1,16 @@
 {
- "generated_at": "2026-11-29T06:33:28+10:00",
- "generated_at_text": "Sun 29 Nov 2026 06:33 AM AEST",
+ "generated_at": "2026-11-29T11:37:55+10:00",
+ "generated_at_text": "Sun 29 Nov 2026 11:37 AM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "fallback",
-   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-11-29T06:30:06+10:00",
-   "errors": [
-    "api: HTTP 429"
-   ],
+   "used": "api",
+   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+   "feed_published": "2026-11-29T11:36:47+10:00",
+   "errors": [],
    "ok": true,
    "stale": false,
-   "count": 10
+   "count": 15
   },
   "NSW": {
    "feeds": [
@@ -22,7 +20,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 125
+     "features": 130
     }
    ],
    "ok": true,
@@ -92,12 +90,12 @@
   {
    "id": "ret4",
    "name": "Return day 4: Byron Bay → Westbrook",
-   "count": 8,
+   "count": 13,
    "closed": 2,
-   "partial": 6
+   "partial": 11
   }
  ],
- "count": 10,
+ "count": 15,
  "excluded": [],
  "closures": [
   {
@@ -481,6 +479,186 @@
    }
   },
   {
+   "id": 845178,
+   "road": "Chisholm Road",
+   "description": null,
+   "locality": "Carrara",
+   "lga": "Gold Coast City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-29T06:45:00+10:00",
+   "last_updated": "2026-11-29T11:32:45+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 11:32 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845178",
+   "state": "QLD",
+   "distance_km": 1.5,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2288.0,
+   "marker": [
+    -28.00241,
+    153.35824
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -28.0018,
+       153.35896
+      ],
+      [
+       -28.00191,
+       153.35883
+      ],
+      [
+       -28.00207,
+       153.35865
+      ],
+      [
+       -28.00227,
+       153.35842
+      ],
+      [
+       -28.00241,
+       153.35824
+      ],
+      [
+       -28.00241,
+       153.35823
+      ],
+      [
+       -28.00277,
+       153.35771
+      ],
+      [
+       -28.00315,
+       153.35718
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 845206,
+   "road": "State Route 90 / Clagiraba Road",
+   "description": null,
+   "locality": "Clagiraba",
+   "lga": "Gold Coast City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-29T09:57:00+10:00",
+   "last_updated": "2026-11-29T10:02:02+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 10:02 AM AEST",
+   "provided_by": "City of Gold Coast LDCC",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845206",
+   "state": "QLD",
+   "distance_km": 9.3,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2289.0,
+   "marker": [
+    -27.98886,
+    153.24431
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.98865,
+       153.24322
+      ],
+      [
+       -27.98866,
+       153.24325
+      ],
+      [
+       -27.98869,
+       153.24339
+      ],
+      [
+       -27.98871,
+       153.24365
+      ],
+      [
+       -27.98872,
+       153.24372
+      ],
+      [
+       -27.98873,
+       153.24381
+      ],
+      [
+       -27.98877,
+       153.24396
+      ],
+      [
+       -27.9888,
+       153.24405
+      ],
+      [
+       -27.98886,
+       153.24431
+      ],
+      [
+       -27.98923,
+       153.2449
+      ],
+      [
+       -27.98929,
+       153.24501
+      ],
+      [
+       -27.98946,
+       153.24531
+      ],
+      [
+       -27.98974,
+       153.24565
+      ],
+      [
+       -27.98989,
+       153.2458
+      ],
+      [
+       -27.99028,
+       153.2462
+      ]
+     ]
+    ]
+   }
+  },
+  {
    "id": 845035,
    "road": "Maudsland Road",
    "description": "Just North of Birds Road",
@@ -497,8 +675,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-28T10:35:00+10:00",
-   "last_updated": "2026-11-28T22:34:59+10:00",
-   "last_updated_text": "Sat 28 Nov 2026 10:34 PM AEST",
+   "last_updated": "2026-11-29T07:34:59+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 07:34 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845035",
@@ -597,8 +775,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-28T12:23:00+10:00",
-   "last_updated": "2026-11-28T13:26:02+10:00",
-   "last_updated_text": "Sat 28 Nov 2026 01:26 PM AEST",
+   "last_updated": "2026-11-29T09:24:01+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 09:24 AM AEST",
    "provided_by": "City of Gold Coast LDCC",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845059",
@@ -761,6 +939,130 @@
    }
   },
   {
+   "id": 845179,
+   "road": "Tarata Road",
+   "description": "Between Guanaba Creek Road and SES Shed",
+   "locality": "Guanaba",
+   "lga": "Gold Coast City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-29T06:49:00+10:00",
+   "last_updated": "2026-11-29T06:50:02+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 06:50 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845179",
+   "state": "QLD",
+   "distance_km": 7.1,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2299.0,
+   "marker": [
+    -27.93855,
+    153.25301
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.9396,
+       153.25301
+      ],
+      [
+       -27.93959,
+       153.25301
+      ],
+      [
+       -27.93943,
+       153.25308
+      ],
+      [
+       -27.93935,
+       153.25311
+      ],
+      [
+       -27.93925,
+       153.25313
+      ],
+      [
+       -27.93924,
+       153.25313
+      ],
+      [
+       -27.93913,
+       153.25314
+      ],
+      [
+       -27.93905,
+       153.25315
+      ],
+      [
+       -27.93894,
+       153.25314
+      ],
+      [
+       -27.93889,
+       153.25313
+      ],
+      [
+       -27.93882,
+       153.25312
+      ],
+      [
+       -27.93855,
+       153.25301
+      ],
+      [
+       -27.93822,
+       153.25287
+      ],
+      [
+       -27.93819,
+       153.25286
+      ],
+      [
+       -27.93805,
+       153.2528
+      ],
+      [
+       -27.93802,
+       153.25278
+      ],
+      [
+       -27.93783,
+       153.25267
+      ],
+      [
+       -27.93769,
+       153.2526
+      ],
+      [
+       -27.93763,
+       153.25257
+      ],
+      [
+       -27.9375,
+       153.25252
+      ]
+     ]
+    ]
+   }
+  },
+  {
    "id": 845056,
    "road": "Siganto Drive",
    "description": null,
@@ -777,8 +1079,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-28T12:19:00+10:00",
-   "last_updated": "2026-11-28T13:26:01+10:00",
-   "last_updated_text": "Sat 28 Nov 2026 01:26 PM AEST",
+   "last_updated": "2026-11-29T09:22:02+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 09:22 AM AEST",
    "provided_by": "City of Gold Coast LDCC",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845056",
@@ -942,6 +1244,260 @@
       ]
      ]
     ]
+   }
+  },
+  {
+   "id": 845208,
+   "road": "Ipswich Rosewood Road",
+   "description": "Between McGearys Rd and Haigslea Amberley Rd",
+   "locality": "Jeebropilly",
+   "lga": "Ipswich City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Water over road",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Both directions",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-29T10:18:00+10:00",
+   "last_updated": "2026-11-29T10:18:57+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 10:18 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845208",
+   "state": "QLD",
+   "distance_km": 7.5,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2383.0,
+   "marker": [
+    -27.6463,
+    152.65334
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.64399,
+       152.66576
+      ],
+      [
+       -27.64451,
+       152.66295
+      ],
+      [
+       -27.64454,
+       152.66277
+      ],
+      [
+       -27.64458,
+       152.66257
+      ],
+      [
+       -27.64462,
+       152.66237
+      ],
+      [
+       -27.64476,
+       152.66161
+      ],
+      [
+       -27.64495,
+       152.66058
+      ],
+      [
+       -27.6451,
+       152.65978
+      ],
+      [
+       -27.64514,
+       152.65959
+      ],
+      [
+       -27.64521,
+       152.65919
+      ],
+      [
+       -27.64525,
+       152.65899
+      ],
+      [
+       -27.64532,
+       152.65859
+      ],
+      [
+       -27.64559,
+       152.6572
+      ],
+      [
+       -27.64562,
+       152.657
+      ],
+      [
+       -27.6458,
+       152.65606
+      ],
+      [
+       -27.64589,
+       152.65556
+      ],
+      [
+       -27.64597,
+       152.65513
+      ],
+      [
+       -27.646,
+       152.65494
+      ],
+      [
+       -27.64617,
+       152.65401
+      ],
+      [
+       -27.6463,
+       152.65334
+      ],
+      [
+       -27.64634,
+       152.65315
+      ],
+      [
+       -27.64638,
+       152.65295
+      ],
+      [
+       -27.64649,
+       152.65235
+      ],
+      [
+       -27.64653,
+       152.65215
+      ],
+      [
+       -27.64657,
+       152.65195
+      ],
+      [
+       -27.64668,
+       152.65134
+      ],
+      [
+       -27.64672,
+       152.65116
+      ],
+      [
+       -27.64675,
+       152.65096
+      ],
+      [
+       -27.64686,
+       152.65037
+      ],
+      [
+       -27.6469,
+       152.6502
+      ],
+      [
+       -27.6469,
+       152.65017
+      ],
+      [
+       -27.64694,
+       152.64997
+      ],
+      [
+       -27.64728,
+       152.64816
+      ],
+      [
+       -27.64785,
+       152.6451
+      ],
+      [
+       -27.64805,
+       152.64401
+      ],
+      [
+       -27.64809,
+       152.64381
+      ],
+      [
+       -27.64816,
+       152.64341
+      ],
+      [
+       -27.64831,
+       152.64262
+      ],
+      [
+       -27.64855,
+       152.64132
+      ],
+      [
+       -27.64857,
+       152.64121
+      ],
+      [
+       -27.64858,
+       152.64112
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 845220,
+   "road": "Haigslea Amberley Road",
+   "description": "Between Bell Street and Toohey Road",
+   "locality": "Walloon",
+   "lga": "Ipswich City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Water over road",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-29T11:28:00+10:00",
+   "last_updated": "2026-11-29T11:30:11+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 11:30 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845220",
+   "state": "QLD",
+   "distance_km": 4.6,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2384.0,
+   "marker": [
+    -27.61662,
+    152.66197
+   ],
+   "geometry": {
+    "points": [
+     [
+      -27.61662,
+      152.66197
+     ]
+    ],
+    "lines": []
    }
   }
  ]
