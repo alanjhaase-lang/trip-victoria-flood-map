@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-29T19:25:05+10:00",
- "generated_at_text": "Sun 29 Nov 2026 07:25 PM AEST",
+ "generated_at": "2026-11-30T04:01:40+10:00",
+ "generated_at_text": "Mon 30 Nov 2026 04:01 AM AEST",
  "stale": false,
  "sources": {
   "QLD": {
    "used": "fallback",
    "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-11-29T19:22:10+10:00",
+   "feed_published": "2026-11-30T04:00:04+10:00",
    "errors": [
     "api: HTTP 429"
    ],
    "ok": true,
    "stale": false,
-   "count": 11
+   "count": 9
   },
   "NSW": {
    "feeds": [
@@ -22,7 +22,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 131
+     "features": 130
     }
    ],
    "ok": true,
@@ -92,12 +92,12 @@
   {
    "id": "ret4",
    "name": "Return day 4: Byron Bay → Westbrook",
-   "count": 9,
+   "count": 7,
    "closed": 2,
-   "partial": 7
+   "partial": 5
   }
  ],
- "count": 11,
+ "count": 9,
  "excluded": [],
  "closures": [
   {
@@ -209,8 +209,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-29T05:59:00+10:00",
-   "last_updated": "2026-11-29T17:58:59+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 05:58 PM AEST",
+   "last_updated": "2026-11-29T20:47:20+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 08:47 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845169",
@@ -301,186 +301,6 @@
    }
   },
   {
-   "id": 845178,
-   "road": "Chisholm Road",
-   "description": null,
-   "locality": "Carrara",
-   "lga": "Gold Coast City",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-29T06:45:00+10:00",
-   "last_updated": "2026-11-29T11:32:45+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 11:32 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845178",
-   "state": "QLD",
-   "distance_km": 1.5,
-   "days": [
-    "ret4"
-   ],
-   "legs": [
-    "ret"
-   ],
-   "nearest_day": "ret4",
-   "leg_km": 2288.0,
-   "marker": [
-    -28.00241,
-    153.35824
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -28.0018,
-       153.35896
-      ],
-      [
-       -28.00191,
-       153.35883
-      ],
-      [
-       -28.00207,
-       153.35865
-      ],
-      [
-       -28.00227,
-       153.35842
-      ],
-      [
-       -28.00241,
-       153.35824
-      ],
-      [
-       -28.00241,
-       153.35823
-      ],
-      [
-       -28.00277,
-       153.35771
-      ],
-      [
-       -28.00315,
-       153.35718
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "id": 845206,
-   "road": "State Route 90 / Clagiraba Road",
-   "description": null,
-   "locality": "Clagiraba",
-   "lga": "Gold Coast City",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-29T09:57:00+10:00",
-   "last_updated": "2026-11-29T10:02:02+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 10:02 AM AEST",
-   "provided_by": "City of Gold Coast LDCC",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845206",
-   "state": "QLD",
-   "distance_km": 9.3,
-   "days": [
-    "ret4"
-   ],
-   "legs": [
-    "ret"
-   ],
-   "nearest_day": "ret4",
-   "leg_km": 2289.0,
-   "marker": [
-    -27.98886,
-    153.24431
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.98865,
-       153.24322
-      ],
-      [
-       -27.98866,
-       153.24325
-      ],
-      [
-       -27.98869,
-       153.24339
-      ],
-      [
-       -27.98871,
-       153.24365
-      ],
-      [
-       -27.98872,
-       153.24372
-      ],
-      [
-       -27.98873,
-       153.24381
-      ],
-      [
-       -27.98877,
-       153.24396
-      ],
-      [
-       -27.9888,
-       153.24405
-      ],
-      [
-       -27.98886,
-       153.24431
-      ],
-      [
-       -27.98923,
-       153.2449
-      ],
-      [
-       -27.98929,
-       153.24501
-      ],
-      [
-       -27.98946,
-       153.24531
-      ],
-      [
-       -27.98974,
-       153.24565
-      ],
-      [
-       -27.98989,
-       153.2458
-      ],
-      [
-       -27.99028,
-       153.2462
-      ]
-     ]
-    ]
-   }
-  },
-  {
    "id": 845035,
    "road": "Maudsland Road",
    "description": "Just North of Birds Road",
@@ -497,8 +317,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-28T10:35:00+10:00",
-   "last_updated": "2026-11-29T07:34:59+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 07:34 AM AEST",
+   "last_updated": "2026-11-29T20:54:48+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 08:54 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845035",
@@ -853,8 +673,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-29T06:27:00+10:00",
-   "last_updated": "2026-11-29T18:28:59+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 06:28 PM AEST",
+   "last_updated": "2026-11-30T00:47:25+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 12:47 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845174",
@@ -961,8 +781,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-29T11:28:00+10:00",
-   "last_updated": "2026-11-29T15:58:01+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 03:58 PM AEST",
+   "last_updated": "2026-11-29T19:58:00+10:00",
+   "last_updated_text": "Sun 29 Nov 2026 07:58 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845220",
