@@ -1,26 +1,28 @@
 {
- "generated_at": "2026-11-30T10:04:18+10:00",
- "generated_at_text": "Mon 30 Nov 2026 10:04 AM AEST",
+ "generated_at": "2026-11-30T18:05:14+10:00",
+ "generated_at_text": "Mon 30 Nov 2026 06:05 PM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "api",
-   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-   "feed_published": "2026-11-30T10:03:39+10:00",
-   "errors": [],
+   "used": "fallback",
+   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+   "feed_published": "2026-11-30T18:00:29+10:00",
+   "errors": [
+    "api: HTTP 429"
+   ],
    "ok": true,
    "stale": false,
-   "count": 7
+   "count": 8
   },
   "NSW": {
    "feeds": [
     {
      "url": "https://www.livetraffic.com/traffic/hazards/flood.json",
-     "features": 1
+     "features": 3
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 169
+     "features": 166
     }
    ],
    "ok": true,
@@ -48,9 +50,9 @@
   {
    "id": "out1",
    "name": "Out day 1: Westbrook → Dubbo",
-   "count": 3,
-   "closed": 1,
-   "partial": 2
+   "count": 7,
+   "closed": 4,
+   "partial": 3
   },
   {
    "id": "out2",
@@ -90,12 +92,12 @@
   {
    "id": "ret4",
    "name": "Return day 4: Byron Bay → Westbrook",
-   "count": 4,
-   "closed": 1,
-   "partial": 3
+   "count": 1,
+   "closed": 0,
+   "partial": 1
   }
  ],
- "count": 7,
+ "count": 8,
  "excluded": [],
  "closures": [
   {
@@ -139,6 +141,52 @@
      [
       -27.80713,
       151.57532
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 845520,
+   "road": "Tummaville Road",
+   "description": null,
+   "locality": "Scrubby Mountain",
+   "lga": "Toowoomba Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Road damage",
+   "due_to": "Earlier flooding",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "All directions",
+   "advice": "Use alternative route",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-30T14:00:00+10:00",
+   "last_updated": "2026-11-30T14:04:02+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 02:04 PM AEST",
+   "provided_by": "Toowoomba Regional",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845520",
+   "state": "QLD",
+   "distance_km": 4.0,
+   "days": [
+    "out1"
+   ],
+   "legs": [
+    "out"
+   ],
+   "nearest_day": "out1",
+   "leg_km": 38.0,
+   "marker": [
+    -27.78794,
+    151.55919
+   ],
+   "geometry": {
+    "points": [
+     [
+      -27.78794,
+      151.55919
      ]
     ],
     "lines": []
@@ -327,8 +375,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-10-30T17:17:00+10:00",
-   "last_updated": "2026-11-28T13:17:50+10:00",
-   "last_updated_text": "Sat 28 Nov 2026 01:17 PM AEST",
+   "last_updated": "2026-11-30T14:38:20+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 02:38 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838487",
@@ -357,176 +405,738 @@
    }
   },
   {
-   "id": 845035,
-   "road": "Maudsland Road",
-   "description": "Just North of Birds Road",
-   "locality": "Maudsland",
-   "lga": "Gold Coast City",
-   "event_type": "Flooding",
-   "event_subtype": "Long-term flooding",
-   "due_to": "Heavy rain",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-28T10:35:00+10:00",
-   "last_updated": "2026-11-30T04:30:51+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 04:30 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845035",
-   "state": "QLD",
-   "distance_km": 5.3,
-   "days": [
-    "ret4"
-   ],
-   "legs": [
-    "ret"
-   ],
-   "nearest_day": "ret4",
-   "leg_km": 2299.0,
-   "marker": [
-    -27.93766,
-    153.27239
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.93707,
-       153.27301
-      ],
-      [
-       -27.93711,
-       153.27298
-      ],
-      [
-       -27.9373,
-       153.27279
-      ],
-      [
-       -27.9374,
-       153.27269
-      ],
-      [
-       -27.93743,
-       153.27265
-      ],
-      [
-       -27.93753,
-       153.27254
-      ],
-      [
-       -27.93756,
-       153.27251
-      ],
-      [
-       -27.93766,
-       153.27239
-      ],
-      [
-       -27.93774,
-       153.27228
-      ],
-      [
-       -27.93783,
-       153.27215
-      ],
-      [
-       -27.93787,
-       153.2721
-      ],
-      [
-       -27.93827,
-       153.27161
-      ],
-      [
-       -27.93832,
-       153.27157
-      ],
-      [
-       -27.93843,
-       153.27147
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "id": 845056,
-   "road": "Siganto Drive",
+   "id": 845490,
+   "road": "Millmerran Leyburn Road / Reichle Road / Bellevue Road",
    "description": null,
-   "locality": "Helensvale",
-   "lga": "Gold Coast City",
+   "locality": "Punchs Creek / Yandilla",
+   "lga": "Toowoomba Regional",
    "event_type": "Flooding",
    "event_subtype": "Flash flooding",
    "due_to": "Heavy rain",
    "impact": "Road closed to all traffic",
    "impact_type": "Closures",
    "severity": "closed",
-   "direction": "Both directions",
+   "direction": "All directions",
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-11-28T12:19:00+10:00",
-   "last_updated": "2026-11-29T09:22:02+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 09:22 AM AEST",
-   "provided_by": "City of Gold Coast LDCC",
+   "start": "2026-11-30T12:30:00+10:00",
+   "last_updated": "2026-11-30T12:28:04+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 12:28 PM AEST",
+   "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845056",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845490",
    "state": "QLD",
-   "distance_km": 0.1,
+   "distance_km": 5.5,
    "days": [
-    "ret4"
+    "out1"
    ],
    "legs": [
-    "ret"
+    "out"
    ],
-   "nearest_day": "ret4",
-   "leg_km": 2300.0,
+   "nearest_day": "out1",
+   "leg_km": 62.0,
    "marker": [
-    -27.90391,
-    153.31682
+    -27.89145,
+    151.3896
    ],
    "geometry": {
     "points": [],
     "lines": [
      [
       [
-       -27.90272,
-       153.31646
+       -27.85775,
+       151.39586
       ],
       [
-       -27.90294,
-       153.31653
+       -27.88305,
+       151.39134
       ],
       [
-       -27.90355,
-       153.31671
+       -27.88335,
+       151.39115
       ],
       [
-       -27.90363,
-       153.31673
+       -27.88363,
+       151.391
       ],
       [
-       -27.90391,
-       153.31682
+       -27.88392,
+       151.3909
       ],
       [
-       -27.90433,
-       153.31695
+       -27.88394,
+       151.39089
       ],
       [
-       -27.90451,
-       153.31701
+       -27.88429,
+       151.3908
       ],
       [
-       -27.9047,
-       153.31708
+       -27.88568,
+       151.39057
+      ],
+      [
+       -27.89145,
+       151.3896
+      ],
+      [
+       -27.89172,
+       151.38958
+      ],
+      [
+       -27.89195,
+       151.38952
+      ],
+      [
+       -27.89201,
+       151.38949
+      ],
+      [
+       -27.89207,
+       151.38944
+      ],
+      [
+       -27.89216,
+       151.38937
+      ],
+      [
+       -27.89223,
+       151.38929
+      ],
+      [
+       -27.89234,
+       151.38916
+      ],
+      [
+       -27.89248,
+       151.38893
+      ],
+      [
+       -27.89263,
+       151.38862
+      ],
+      [
+       -27.89308,
+       151.38752
+      ],
+      [
+       -27.89323,
+       151.38704
+      ],
+      [
+       -27.89329,
+       151.38682
+      ],
+      [
+       -27.8933,
+       151.38672
+      ],
+      [
+       -27.8933,
+       151.38671
+      ],
+      [
+       -27.89331,
+       151.38659
+      ],
+      [
+       -27.89331,
+       151.38635
+      ],
+      [
+       -27.89328,
+       151.38621
+      ],
+      [
+       -27.89318,
+       151.38581
+      ],
+      [
+       -27.89302,
+       151.38541
+      ],
+      [
+       -27.89277,
+       151.38487
+      ],
+      [
+       -27.89268,
+       151.38466
+      ],
+      [
+       -27.89248,
+       151.38437
+      ],
+      [
+       -27.89233,
+       151.38417
+      ],
+      [
+       -27.89241,
+       151.38419
+      ],
+      [
+       -27.91843,
+       151.37981
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 845473,
+   "road": "Punchs Creek Road / Owens Scrub Road",
+   "description": "Between Grasstree and Punchs Creek Roads",
+   "locality": "Punchs Creek / Tummaville",
+   "lga": "Toowoomba Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "All directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-30T11:32:00+10:00",
+   "last_updated": "2026-11-30T11:34:05+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 11:34 AM AEST",
+   "provided_by": "Toowoomba Regional",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845473",
+   "state": "QLD",
+   "distance_km": 9.6,
+   "days": [
+    "out1"
+   ],
+   "legs": [
+    "out"
+   ],
+   "nearest_day": "out1",
+   "leg_km": 65.0,
+   "marker": [
+    -27.91204,
+    151.40391
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.91992,
+       151.38899
+      ],
+      [
+       -27.92013,
+       151.39077
+      ],
+      [
+       -27.92013,
+       151.3911
+      ],
+      [
+       -27.92011,
+       151.39127
+      ],
+      [
+       -27.9201,
+       151.39132
+      ],
+      [
+       -27.92005,
+       151.39155
+      ],
+      [
+       -27.92,
+       151.39175
+      ],
+      [
+       -27.91993,
+       151.39196
+      ],
+      [
+       -27.91972,
+       151.39261
+      ],
+      [
+       -27.91955,
+       151.39324
+      ],
+      [
+       -27.91936,
+       151.39373
+      ],
+      [
+       -27.91917,
+       151.39411
+      ],
+      [
+       -27.91881,
+       151.39471
+      ],
+      [
+       -27.91806,
+       151.39612
+      ],
+      [
+       -27.91757,
+       151.39704
+      ],
+      [
+       -27.91737,
+       151.39742
+      ],
+      [
+       -27.91719,
+       151.39773
+      ],
+      [
+       -27.91699,
+       151.39811
+      ],
+      [
+       -27.91638,
+       151.39936
+      ],
+      [
+       -27.91603,
+       151.40021
+      ],
+      [
+       -27.91589,
+       151.40057
+      ],
+      [
+       -27.91581,
+       151.40084
+      ],
+      [
+       -27.91563,
+       151.4013
+      ],
+      [
+       -27.9156,
+       151.40137
+      ],
+      [
+       -27.91554,
+       151.40147
+      ],
+      [
+       -27.91552,
+       151.40151
+      ],
+      [
+       -27.91548,
+       151.40155
+      ],
+      [
+       -27.91541,
+       151.40161
+      ],
+      [
+       -27.91537,
+       151.40163
+      ],
+      [
+       -27.91524,
+       151.40174
+      ],
+      [
+       -27.91508,
+       151.40188
+      ],
+      [
+       -27.91457,
+       151.4022
+      ],
+      [
+       -27.9137,
+       151.40273
+      ],
+      [
+       -27.91269,
+       151.40343
+      ],
+      [
+       -27.91204,
+       151.40391
+      ],
+      [
+       -27.91167,
+       151.40422
+      ],
+      [
+       -27.9112,
+       151.4047
+      ],
+      [
+       -27.91103,
+       151.4049
+      ],
+      [
+       -27.91092,
+       151.40504
+      ],
+      [
+       -27.90848,
+       151.4091
+      ],
+      [
+       -27.90723,
+       151.41122
+      ],
+      [
+       -27.90594,
+       151.4134
+      ],
+      [
+       -27.90545,
+       151.41423
+      ],
+      [
+       -27.90509,
+       151.41478
+      ],
+      [
+       -27.90507,
+       151.41483
+      ],
+      [
+       -27.90492,
+       151.41511
+      ],
+      [
+       -27.90485,
+       151.41529
+      ],
+      [
+       -27.90481,
+       151.41545
+      ],
+      [
+       -27.90478,
+       151.41559
+      ],
+      [
+       -27.90478,
+       151.41565
+      ],
+      [
+       -27.90477,
+       151.4158
+      ],
+      [
+       -27.90477,
+       151.41585
+      ],
+      [
+       -27.90478,
+       151.41604
+      ],
+      [
+       -27.90485,
+       151.41634
+      ],
+      [
+       -27.90503,
+       151.41706
+      ],
+      [
+       -27.90506,
+       151.41716
+      ],
+      [
+       -27.90513,
+       151.41754
+      ],
+      [
+       -27.90522,
+       151.41796
+      ],
+      [
+       -27.90529,
+       151.41843
+      ],
+      [
+       -27.90533,
+       151.41882
+      ],
+      [
+       -27.90533,
+       151.41895
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 845491,
+   "road": "Punchs Creek Road",
+   "description": null,
+   "locality": "Punchs Creek",
+   "lga": "Toowoomba Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Road damage",
+   "due_to": "Earlier flooding",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "All directions",
+   "advice": "Use alternative route",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-30T12:29:00+10:00",
+   "last_updated": "2026-11-30T12:30:13+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 12:30 PM AEST",
+   "provided_by": "Toowoomba Regional",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845491",
+   "state": "QLD",
+   "distance_km": 9.7,
+   "days": [
+    "out1"
+   ],
+   "legs": [
+    "out"
+   ],
+   "nearest_day": "out1",
+   "leg_km": 65.0,
+   "marker": [
+    -27.97513,
+    151.39435
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.97196,
+       151.39403
+      ],
+      [
+       -27.97217,
+       151.39412
+      ],
+      [
+       -27.97228,
+       151.39416
+      ],
+      [
+       -27.97256,
+       151.39426
+      ],
+      [
+       -27.9729,
+       151.3944
+      ],
+      [
+       -27.97314,
+       151.39448
+      ],
+      [
+       -27.97328,
+       151.39451
+      ],
+      [
+       -27.97341,
+       151.39453
+      ],
+      [
+       -27.97356,
+       151.39455
+      ],
+      [
+       -27.97369,
+       151.39455
+      ],
+      [
+       -27.97384,
+       151.39455
+      ],
+      [
+       -27.97393,
+       151.39454
+      ],
+      [
+       -27.97407,
+       151.39452
+      ],
+      [
+       -27.97436,
+       151.39447
+      ],
+      [
+       -27.97513,
+       151.39435
+      ],
+      [
+       -27.97591,
+       151.39422
+      ],
+      [
+       -27.97667,
+       151.3941
+      ],
+      [
+       -27.9786,
+       151.39378
+      ],
+      [
+       -27.97934,
+       151.39366
+      ],
+      [
+       -27.98019,
+       151.39352
+      ],
+      [
+       -27.98109,
+       151.39335
+      ],
+      [
+       -27.9813,
+       151.39332
+      ],
+      [
+       -27.99215,
+       151.39217
+      ],
+      [
+       -27.99439,
+       151.3918
+      ],
+      [
+       -27.99606,
+       151.39152
+      ],
+      [
+       -28.00009,
+       151.39207
+      ],
+      [
+       -28.00463,
+       151.3914
+      ],
+      [
+       -28.00492,
+       151.39145
+      ],
+      [
+       -28.00622,
+       151.39169
+      ],
+      [
+       -28.00634,
+       151.39171
+      ],
+      [
+       -28.00687,
+       151.39181
+      ],
+      [
+       -28.00734,
+       151.3919
+      ],
+      [
+       -28.00754,
+       151.39193
+      ],
+      [
+       -28.00766,
+       151.39194
+      ],
+      [
+       -28.00785,
+       151.39194
+      ],
+      [
+       -28.00809,
+       151.39191
+      ],
+      [
+       -28.0085,
+       151.39185
+      ],
+      [
+       -28.0099,
+       151.39165
+      ],
+      [
+       -28.01068,
+       151.39155
+      ],
+      [
+       -28.01134,
+       151.39146
+      ]
+     ],
+     [
+      [
+       -27.92064,
+       151.38872
+      ],
+      [
+       -27.93766,
+       151.38607
+      ],
+      [
+       -27.93777,
+       151.38617
+      ],
+      [
+       -27.93785,
+       151.38627
+      ],
+      [
+       -27.93795,
+       151.3864
+      ],
+      [
+       -27.93816,
+       151.3868
+      ],
+      [
+       -27.9382,
+       151.38685
+      ],
+      [
+       -27.93824,
+       151.38692
+      ],
+      [
+       -27.93828,
+       151.38697
+      ],
+      [
+       -27.93834,
+       151.38701
+      ],
+      [
+       -27.93843,
+       151.38704
+      ],
+      [
+       -27.93852,
+       151.38709
+      ],
+      [
+       -27.93876,
+       151.38716
+      ],
+      [
+       -27.9389,
+       151.38719
+      ],
+      [
+       -27.96392,
+       151.39024
+      ],
+      [
+       -27.96953,
+       151.3931
       ]
      ]
     ]
@@ -606,52 +1216,6 @@
       ]
      ]
     ]
-   }
-  },
-  {
-   "id": 845220,
-   "road": "Haigslea Amberley Road",
-   "description": "Between Bell Street and Toohey Road",
-   "locality": "Walloon",
-   "lga": "Ipswich City",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-29T11:28:00+10:00",
-   "last_updated": "2026-11-30T06:10:33+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 06:10 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845220",
-   "state": "QLD",
-   "distance_km": 4.6,
-   "days": [
-    "ret4"
-   ],
-   "legs": [
-    "ret"
-   ],
-   "nearest_day": "ret4",
-   "leg_km": 2384.0,
-   "marker": [
-    -27.61662,
-    152.66197
-   ],
-   "geometry": {
-    "points": [
-     [
-      -27.61662,
-      152.66197
-     ]
-    ],
-    "lines": []
    }
   }
  ]
