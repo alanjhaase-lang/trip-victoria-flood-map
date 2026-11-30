@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-30T18:05:14+10:00",
- "generated_at_text": "Mon 30 Nov 2026 06:05 PM AEST",
+ "generated_at": "2026-12-01T07:20:28+10:00",
+ "generated_at_text": "Tue 01 Dec 2026 07:20 AM AEST",
  "stale": false,
  "sources": {
   "QLD": {
    "used": "fallback",
    "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-11-30T18:00:29+10:00",
+   "feed_published": "2026-12-01T07:15:26+10:00",
    "errors": [
     "api: HTTP 429"
    ],
    "ok": true,
    "stale": false,
-   "count": 8
+   "count": 7
   },
   "NSW": {
    "feeds": [
@@ -22,7 +22,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 166
+     "features": 157
     }
    ],
    "ok": true,
@@ -50,8 +50,8 @@
   {
    "id": "out1",
    "name": "Out day 1: Westbrook → Dubbo",
-   "count": 7,
-   "closed": 4,
+   "count": 6,
+   "closed": 3,
    "partial": 3
   },
   {
@@ -97,7 +97,7 @@
    "partial": 1
   }
  ],
- "count": 8,
+ "count": 7,
  "excluded": [],
  "closures": [
   {
@@ -147,52 +147,6 @@
    }
   },
   {
-   "id": 845520,
-   "road": "Tummaville Road",
-   "description": null,
-   "locality": "Scrubby Mountain",
-   "lga": "Toowoomba Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Road damage",
-   "due_to": "Earlier flooding",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "All directions",
-   "advice": "Use alternative route",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-30T14:00:00+10:00",
-   "last_updated": "2026-11-30T14:04:02+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 02:04 PM AEST",
-   "provided_by": "Toowoomba Regional",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845520",
-   "state": "QLD",
-   "distance_km": 4.0,
-   "days": [
-    "out1"
-   ],
-   "legs": [
-    "out"
-   ],
-   "nearest_day": "out1",
-   "leg_km": 38.0,
-   "marker": [
-    -27.78794,
-    151.55919
-   ],
-   "geometry": {
-    "points": [
-     [
-      -27.78794,
-      151.55919
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
    "id": 845435,
    "road": "Fysh Road / Yarramalong Road / Yarramalong Road",
    "description": "Between Millmerran Leyburn and Fysh Roads",
@@ -209,8 +163,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T09:22:00+10:00",
-   "last_updated": "2026-11-30T09:24:04+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 09:24 AM AEST",
+   "last_updated": "2026-12-01T07:06:17+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 07:06 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845435",
@@ -421,8 +375,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T12:30:00+10:00",
-   "last_updated": "2026-11-30T12:28:04+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 12:28 PM AEST",
+   "last_updated": "2026-12-01T07:04:01+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 07:04 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845490",
@@ -601,8 +555,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T11:32:00+10:00",
-   "last_updated": "2026-11-30T11:34:05+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 11:34 AM AEST",
+   "last_updated": "2026-12-01T07:06:20+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 07:06 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845473",
@@ -889,8 +843,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T12:29:00+10:00",
-   "last_updated": "2026-11-30T12:30:13+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 12:30 PM AEST",
+   "last_updated": "2026-12-01T07:08:07+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 07:08 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845491",
