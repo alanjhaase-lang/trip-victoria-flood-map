@@ -1,18 +1,16 @@
 {
- "generated_at": "2026-11-30T04:01:40+10:00",
- "generated_at_text": "Mon 30 Nov 2026 04:01 AM AEST",
+ "generated_at": "2026-11-30T10:04:18+10:00",
+ "generated_at_text": "Mon 30 Nov 2026 10:04 AM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "fallback",
-   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-11-30T04:00:04+10:00",
-   "errors": [
-    "api: HTTP 429"
-   ],
+   "used": "api",
+   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+   "feed_published": "2026-11-30T10:03:39+10:00",
+   "errors": [],
    "ok": true,
    "stale": false,
-   "count": 9
+   "count": 7
   },
   "NSW": {
    "feeds": [
@@ -22,7 +20,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 130
+     "features": 169
     }
    ],
    "ok": true,
@@ -50,8 +48,8 @@
   {
    "id": "out1",
    "name": "Out day 1: Westbrook → Dubbo",
-   "count": 2,
-   "closed": 0,
+   "count": 3,
+   "closed": 1,
    "partial": 2
   },
   {
@@ -92,12 +90,12 @@
   {
    "id": "ret4",
    "name": "Return day 4: Byron Bay → Westbrook",
-   "count": 7,
-   "closed": 2,
-   "partial": 5
+   "count": 4,
+   "closed": 1,
+   "partial": 3
   }
  ],
- "count": 9,
+ "count": 7,
  "excluded": [],
  "closures": [
   {
@@ -147,6 +145,172 @@
    }
   },
   {
+   "id": 845435,
+   "road": "Fysh Road / Yarramalong Road / Yarramalong Road",
+   "description": "Between Millmerran Leyburn and Fysh Roads",
+   "locality": "Tummaville",
+   "lga": "Toowoomba Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "All directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-11-30T09:22:00+10:00",
+   "last_updated": "2026-11-30T09:24:04+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 09:24 AM AEST",
+   "provided_by": "Toowoomba Regional",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845435",
+   "state": "QLD",
+   "distance_km": 4.8,
+   "days": [
+    "out1"
+   ],
+   "legs": [
+    "out"
+   ],
+   "nearest_day": "out1",
+   "leg_km": 53.0,
+   "marker": [
+    -27.83571,
+    151.44993
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.81511,
+       151.45375
+      ],
+      [
+       -27.82958,
+       151.45074
+      ],
+      [
+       -27.83449,
+       151.44966
+      ],
+      [
+       -27.83454,
+       151.4496
+      ],
+      [
+       -27.83461,
+       151.44952
+      ],
+      [
+       -27.83468,
+       151.44944
+      ],
+      [
+       -27.83475,
+       151.44937
+      ],
+      [
+       -27.83482,
+       151.44932
+      ],
+      [
+       -27.83485,
+       151.4493
+      ],
+      [
+       -27.83489,
+       151.4493
+      ],
+      [
+       -27.83493,
+       151.44929
+      ],
+      [
+       -27.83498,
+       151.4493
+      ],
+      [
+       -27.83502,
+       151.4493
+      ],
+      [
+       -27.83505,
+       151.44931
+      ],
+      [
+       -27.8351,
+       151.44933
+      ],
+      [
+       -27.83514,
+       151.44936
+      ],
+      [
+       -27.83567,
+       151.44991
+      ],
+      [
+       -27.83571,
+       151.44993
+      ],
+      [
+       -27.83576,
+       151.44996
+      ],
+      [
+       -27.8358,
+       151.44998
+      ],
+      [
+       -27.83584,
+       151.44999
+      ],
+      [
+       -27.83591,
+       151.44999
+      ],
+      [
+       -27.83599,
+       151.45
+      ],
+      [
+       -27.83607,
+       151.45001
+      ],
+      [
+       -27.83717,
+       151.44986
+      ],
+      [
+       -27.83862,
+       151.44964
+      ],
+      [
+       -27.83871,
+       151.44963
+      ],
+      [
+       -27.83878,
+       151.45012
+      ]
+     ],
+     [
+      [
+       -27.83878,
+       151.45014
+      ],
+      [
+       -27.86253,
+       151.44641
+      ]
+     ]
+    ]
+   }
+  },
+  {
    "id": 838487,
    "road": "Gore Highway",
    "description": "Condamine River Bridge",
@@ -193,114 +357,6 @@
    }
   },
   {
-   "id": 845169,
-   "road": "Hardys Road",
-   "description": "Between Bonogin Road and Glenmore Drive",
-   "locality": "Bonogin / Mudgeeraba",
-   "lga": "Gold Coast City",
-   "event_type": "Flooding",
-   "event_subtype": "Long-term flooding",
-   "due_to": "Heavy rain",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-29T05:59:00+10:00",
-   "last_updated": "2026-11-29T20:47:20+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 08:47 PM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845169",
-   "state": "QLD",
-   "distance_km": 3.5,
-   "days": [
-    "ret4"
-   ],
-   "legs": [
-    "ret"
-   ],
-   "nearest_day": "ret4",
-   "leg_km": 2278.0,
-   "marker": [
-    -28.11266,
-    153.36359
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -28.11324,
-       153.36368
-      ],
-      [
-       -28.1132,
-       153.36367
-      ],
-      [
-       -28.11317,
-       153.36365
-      ],
-      [
-       -28.11314,
-       153.36364
-      ],
-      [
-       -28.11311,
-       153.36363
-      ],
-      [
-       -28.11306,
-       153.36362
-      ],
-      [
-       -28.11294,
-       153.36361
-      ],
-      [
-       -28.11284,
-       153.3636
-      ],
-      [
-       -28.11266,
-       153.36359
-      ],
-      [
-       -28.11265,
-       153.36359
-      ],
-      [
-       -28.11248,
-       153.36358
-      ],
-      [
-       -28.11229,
-       153.36356
-      ],
-      [
-       -28.11212,
-       153.36356
-      ],
-      [
-       -28.11206,
-       153.36355
-      ],
-      [
-       -28.11189,
-       153.36357
-      ],
-      [
-       -28.11184,
-       153.36358
-      ]
-     ]
-    ]
-   }
-  },
-  {
    "id": 845035,
    "road": "Maudsland Road",
    "description": "Just North of Birds Road",
@@ -317,8 +373,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-28T10:35:00+10:00",
-   "last_updated": "2026-11-29T20:54:48+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 08:54 PM AEST",
+   "last_updated": "2026-11-30T04:30:51+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 04:30 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845035",
@@ -401,186 +457,6 @@
    }
   },
   {
-   "id": 845059,
-   "road": "Birds Road",
-   "description": null,
-   "locality": "Maudsland",
-   "lga": "Gold Coast City",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-28T12:23:00+10:00",
-   "last_updated": "2026-11-29T09:24:01+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 09:24 AM AEST",
-   "provided_by": "City of Gold Coast LDCC",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845059",
-   "state": "QLD",
-   "distance_km": 6.1,
-   "days": [
-    "ret4"
-   ],
-   "legs": [
-    "ret"
-   ],
-   "nearest_day": "ret4",
-   "leg_km": 2299.0,
-   "marker": [
-    -27.93746,
-    153.26326
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.93725,
-       153.263
-      ],
-      [
-       -27.93741,
-       153.26321
-      ],
-      [
-       -27.93746,
-       153.26326
-      ],
-      [
-       -27.9376,
-       153.26345
-      ],
-      [
-       -27.93761,
-       153.26346
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "id": 845166,
-   "road": "Billiau Road",
-   "description": null,
-   "locality": "Guanaba",
-   "lga": "Gold Coast City",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-29T05:11:00+10:00",
-   "last_updated": "2026-11-29T05:18:03+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 05:18 AM AEST",
-   "provided_by": "City of Gold Coast LDCC",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845166",
-   "state": "QLD",
-   "distance_km": 8.2,
-   "days": [
-    "ret4"
-   ],
-   "legs": [
-    "ret"
-   ],
-   "nearest_day": "ret4",
-   "leg_km": 2299.0,
-   "marker": [
-    -27.93696,
-    153.23964
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.9367,
-       153.23904
-      ],
-      [
-       -27.93674,
-       153.23908
-      ],
-      [
-       -27.93676,
-       153.23911
-      ],
-      [
-       -27.9368,
-       153.23917
-      ],
-      [
-       -27.93681,
-       153.2392
-      ],
-      [
-       -27.93685,
-       153.23929
-      ],
-      [
-       -27.93691,
-       153.23944
-      ],
-      [
-       -27.93692,
-       153.23951
-      ],
-      [
-       -27.93696,
-       153.23964
-      ],
-      [
-       -27.93697,
-       153.23972
-      ],
-      [
-       -27.93699,
-       153.23984
-      ],
-      [
-       -27.93701,
-       153.23996
-      ],
-      [
-       -27.93703,
-       153.24004
-      ],
-      [
-       -27.93704,
-       153.24008
-      ],
-      [
-       -27.93705,
-       153.24012
-      ],
-      [
-       -27.93707,
-       153.24017
-      ],
-      [
-       -27.93709,
-       153.24021
-      ],
-      [
-       -27.93709,
-       153.24022
-      ]
-     ]
-    ]
-   }
-  },
-  {
    "id": 845056,
    "road": "Siganto Drive",
    "description": null,
@@ -657,14 +533,14 @@
    }
   },
   {
-   "id": 845174,
-   "road": "Hotham Creek Road",
-   "description": "between Fern Hill Drive and Rosemount Drive",
-   "locality": "Willow Vale",
-   "lga": "Gold Coast City",
+   "id": 845414,
+   "road": "State Route 92 / Stanmore Road",
+   "description": null,
+   "locality": "Wolffdene / Yatala",
+   "lga": "Gold Coast City / Logan City",
    "event_type": "Flooding",
    "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
+   "due_to": "Water over road",
    "impact": "All lanes affected",
    "impact_type": "Lanes affected",
    "severity": "partial",
@@ -672,14 +548,14 @@
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-11-29T06:27:00+10:00",
-   "last_updated": "2026-11-30T00:47:25+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 12:47 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
+   "start": "2026-11-30T08:07:00+10:00",
+   "last_updated": "2026-11-30T08:10:02+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 08:10 AM AEST",
+   "provided_by": "City of Gold Coast LDCC",
    "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845174",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845414",
    "state": "QLD",
-   "distance_km": 1.1,
+   "distance_km": 5.4,
    "days": [
     "ret4"
    ],
@@ -687,78 +563,46 @@
     "ret"
    ],
    "nearest_day": "ret4",
-   "leg_km": 2311.0,
+   "leg_km": 2320.0,
    "marker": [
-    -27.82672,
-    153.27618
+    -27.77447,
+    153.1863
    ],
    "geometry": {
     "points": [],
     "lines": [
      [
       [
-       -27.82644,
-       153.27657
+       -27.77433,
+       153.18606
       ],
       [
-       -27.82655,
-       153.2765
+       -27.77435,
+       153.1861
       ],
       [
-       -27.82657,
-       153.27648
+       -27.77439,
+       153.18615
       ],
       [
-       -27.82662,
-       153.27643
+       -27.7744,
+       153.18617
       ],
       [
-       -27.82665,
-       153.27639
+       -27.77447,
+       153.1863
       ],
       [
-       -27.82667,
-       153.27635
+       -27.77498,
+       153.18735
       ],
       [
-       -27.82668,
-       153.27632
+       -27.77499,
+       153.18738
       ],
       [
-       -27.82671,
-       153.27625
-      ],
-      [
-       -27.82672,
-       153.27619
-      ],
-      [
-       -27.82672,
-       153.27618
-      ],
-      [
-       -27.82673,
-       153.27616
-      ],
-      [
-       -27.82674,
-       153.27599
-      ],
-      [
-       -27.82674,
-       153.27598
-      ],
-      [
-       -27.82675,
-       153.27596
-      ],
-      [
-       -27.82678,
-       153.27559
-      ],
-      [
-       -27.82678,
-       153.27556
+       -27.77509,
+       153.18767
       ]
      ]
     ]
@@ -781,8 +625,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-29T11:28:00+10:00",
-   "last_updated": "2026-11-29T19:58:00+10:00",
-   "last_updated_text": "Sun 29 Nov 2026 07:58 PM AEST",
+   "last_updated": "2026-11-30T06:10:33+10:00",
+   "last_updated_text": "Mon 30 Nov 2026 06:10 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845220",
