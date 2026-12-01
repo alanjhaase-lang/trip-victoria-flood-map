@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-01T07:20:28+10:00",
- "generated_at_text": "Tue 01 Dec 2026 07:20 AM AEST",
+ "generated_at": "2026-12-01T20:00:51+10:00",
+ "generated_at_text": "Tue 01 Dec 2026 08:00 PM AEST",
  "stale": false,
  "sources": {
   "QLD": {
    "used": "fallback",
    "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-12-01T07:15:26+10:00",
+   "feed_published": "2026-12-01T20:00:03+10:00",
    "errors": [
     "api: HTTP 429"
    ],
@@ -22,7 +22,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 157
+     "features": 140
     }
    ],
    "ok": true,
@@ -51,8 +51,8 @@
    "id": "out1",
    "name": "Out day 1: Westbrook → Dubbo",
    "count": 6,
-   "closed": 3,
-   "partial": 3
+   "closed": 2,
+   "partial": 4
   },
   {
    "id": "out2",
@@ -117,8 +117,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-19T07:37:00+10:00",
-   "last_updated": "2026-11-25T06:24:18+10:00",
-   "last_updated_text": "Wed 25 Nov 2026 06:24 AM AEST",
+   "last_updated": "2026-12-01T13:36:02+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 01:36 PM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/842919",
@@ -185,6 +185,16 @@
    "geometry": {
     "points": [],
     "lines": [
+     [
+      [
+       -27.83878,
+       151.45014
+      ],
+      [
+       -27.86253,
+       151.44641
+      ]
+     ],
      [
       [
        -27.81511,
@@ -297,16 +307,6 @@
       [
        -27.83878,
        151.45012
-      ]
-     ],
-     [
-      [
-       -27.83878,
-       151.45014
-      ],
-      [
-       -27.86253,
-       151.44641
       ]
      ]
     ]
@@ -547,16 +547,16 @@
    "event_type": "Flooding",
    "event_subtype": "Flash flooding",
    "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
    "direction": "All directions",
    "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
    "start": "2026-11-30T11:32:00+10:00",
-   "last_updated": "2026-12-01T07:06:20+10:00",
-   "last_updated_text": "Tue 01 Dec 2026 07:06 AM AEST",
+   "last_updated": "2026-12-01T11:44:02+10:00",
+   "last_updated_text": "Tue 01 Dec 2026 11:44 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845473",
