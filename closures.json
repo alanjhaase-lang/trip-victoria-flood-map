@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-01T20:00:51+10:00",
- "generated_at_text": "Tue 01 Dec 2026 08:00 PM AEST",
+ "generated_at": "2026-12-02T17:55:56+10:00",
+ "generated_at_text": "Wed 02 Dec 2026 05:55 PM AEST",
  "stale": false,
  "sources": {
   "QLD": {
    "used": "fallback",
    "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-12-01T20:00:03+10:00",
+   "feed_published": "2026-12-02T17:54:36+10:00",
    "errors": [
     "api: HTTP 429"
    ],
@@ -18,11 +18,11 @@
    "feeds": [
     {
      "url": "https://www.livetraffic.com/traffic/hazards/flood.json",
-     "features": 3
+     "features": 2
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 140
+     "features": 143
     }
    ],
    "ok": true,
@@ -163,8 +163,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T09:22:00+10:00",
-   "last_updated": "2026-12-01T07:06:17+10:00",
-   "last_updated_text": "Tue 01 Dec 2026 07:06 AM AEST",
+   "last_updated": "2026-12-02T06:14:02+10:00",
+   "last_updated_text": "Wed 02 Dec 2026 06:14 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845435",
@@ -179,22 +179,12 @@
    "nearest_day": "out1",
    "leg_km": 53.0,
    "marker": [
-    -27.83571,
-    151.44993
+    -27.83567,
+    151.44991
    ],
    "geometry": {
     "points": [],
     "lines": [
-     [
-      [
-       -27.83878,
-       151.45014
-      ],
-      [
-       -27.86253,
-       151.44641
-      ]
-     ],
      [
       [
        -27.81511,
@@ -261,6 +251,14 @@
        151.44936
       ],
       [
+       -27.83525,
+       151.44948
+      ],
+      [
+       -27.83541,
+       151.44964
+      ],
+      [
        -27.83567,
        151.44991
       ],
@@ -308,6 +306,16 @@
        -27.83878,
        151.45012
       ]
+     ],
+     [
+      [
+       -27.83878,
+       151.45014
+      ],
+      [
+       -27.86253,
+       151.44641
+      ]
      ]
     ]
    }
@@ -329,8 +337,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-10-30T17:17:00+10:00",
-   "last_updated": "2026-11-30T14:38:20+10:00",
-   "last_updated_text": "Mon 30 Nov 2026 02:38 PM AEST",
+   "last_updated": "2026-12-02T15:22:50+10:00",
+   "last_updated_text": "Wed 02 Dec 2026 03:22 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838487",
@@ -375,8 +383,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T12:30:00+10:00",
-   "last_updated": "2026-12-01T07:04:01+10:00",
-   "last_updated_text": "Tue 01 Dec 2026 07:04 AM AEST",
+   "last_updated": "2026-12-02T06:14:05+10:00",
+   "last_updated_text": "Wed 02 Dec 2026 06:14 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845490",
@@ -555,8 +563,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T11:32:00+10:00",
-   "last_updated": "2026-12-01T11:44:02+10:00",
-   "last_updated_text": "Tue 01 Dec 2026 11:44 AM AEST",
+   "last_updated": "2026-12-02T06:14:04+10:00",
+   "last_updated_text": "Wed 02 Dec 2026 06:14 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845473",
@@ -843,8 +851,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T12:29:00+10:00",
-   "last_updated": "2026-12-01T07:08:07+10:00",
-   "last_updated_text": "Tue 01 Dec 2026 07:08 AM AEST",
+   "last_updated": "2026-12-02T06:14:09+10:00",
+   "last_updated_text": "Wed 02 Dec 2026 06:14 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845491",
