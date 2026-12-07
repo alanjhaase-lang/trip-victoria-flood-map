@@ -521,7 +521,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.058162.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-08"
   },
   "058167": {
    "minor": null,
@@ -548,7 +548,7 @@
    "datum": "AHD",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.058176.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-08"
   },
   "058178": {
    "minor": 2.1,
@@ -602,7 +602,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.058200.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-08"
   },
   "058201": {
    "minor": null,
@@ -629,7 +629,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.058206.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-08"
   },
   "058234": {
    "minor": null,
@@ -647,7 +647,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.058235.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-08"
   },
   "059121": {
    "minor": 3.0,
@@ -4045,7 +4045,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.558012.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-08"
   },
   "558014": {
    "minor": 1.4,
@@ -4342,7 +4342,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.558087.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-08"
   },
   "558095": {
    "minor": null,
@@ -4396,7 +4396,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.558100.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-08"
   },
   "558101": {
    "minor": null,
