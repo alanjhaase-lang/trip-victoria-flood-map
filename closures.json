@@ -1,15 +1,13 @@
 {
- "generated_at": "2026-12-07T04:47:53+10:00",
- "generated_at_text": "Mon 07 Dec 2026 04:47 AM AEST",
+ "generated_at": "2026-12-07T10:46:12+10:00",
+ "generated_at_text": "Mon 07 Dec 2026 10:46 AM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "fallback",
-   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-12-07T04:45:36+10:00",
-   "errors": [
-    "api: HTTP 429"
-   ],
+   "used": "api",
+   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+   "feed_published": "2026-12-07T10:45:58+10:00",
+   "errors": [],
    "ok": true,
    "stale": false,
    "count": 8
@@ -22,7 +20,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 107
+     "features": 140
     }
    ],
    "ok": true,
@@ -615,8 +613,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-10-30T17:17:00+10:00",
-   "last_updated": "2026-12-07T03:06:05+10:00",
-   "last_updated_text": "Mon 07 Dec 2026 03:06 AM AEST",
+   "last_updated": "2026-12-07T08:20:16+10:00",
+   "last_updated_text": "Mon 07 Dec 2026 08:20 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838487",
