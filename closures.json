@@ -1,15 +1,13 @@
 {
- "generated_at": "2026-12-09T05:56:18+10:00",
- "generated_at_text": "Wed 09 Dec 2026 05:56 AM AEST",
+ "generated_at": "2026-12-09T14:27:58+10:00",
+ "generated_at_text": "Wed 09 Dec 2026 02:27 PM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "fallback",
-   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-12-09T05:53:23+10:00",
-   "errors": [
-    "api: HTTP 429"
-   ],
+   "used": "api",
+   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+   "feed_published": "2026-12-09T14:27:35+10:00",
+   "errors": [],
    "ok": true,
    "stale": false,
    "count": 5
@@ -22,7 +20,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 147
+     "features": 159
     }
    ],
    "ok": true,
@@ -51,8 +49,8 @@
    "id": "out1",
    "name": "Out day 1: Westbrook → Dubbo",
    "count": 5,
-   "closed": 1,
-   "partial": 4
+   "closed": 2,
+   "partial": 3
   },
   {
    "id": "out2",
@@ -425,29 +423,29 @@
    }
   },
   {
-   "id": 838487,
-   "road": "Gore Highway",
-   "description": "Condamine River Bridge",
-   "locality": "Pampas",
+   "id": 847620,
+   "road": "Yarramalong Road",
+   "description": "Yarramalong Weir",
+   "locality": "Tummaville",
    "lga": "Toowoomba Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Road damage",
-   "due_to": "Earlier flooding",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Both directions",
-   "advice": "Reduced speed limit (80km/h)",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "All directions",
+   "advice": "Do not drive in flood waters",
    "information": null,
    "status": "Published",
-   "start": "2026-10-30T17:17:00+10:00",
-   "last_updated": "2026-12-07T14:19:16+10:00",
-   "last_updated_text": "Mon 07 Dec 2026 02:19 PM AEST",
-   "provided_by": "Department of Transport and Main Roads",
+   "start": "2026-11-14T16:00:00+10:00",
+   "last_updated": "2026-12-09T07:50:04+10:00",
+   "last_updated_text": "Wed 09 Dec 2026 07:50 AM AEST",
+   "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/838487",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/847620",
    "state": "QLD",
-   "distance_km": 0.0,
+   "distance_km": 6.1,
    "days": [
     "out1"
    ],
@@ -455,19 +453,133 @@
     "out"
    ],
    "nearest_day": "out1",
-   "leg_km": 59.0,
+   "leg_km": 53.0,
    "marker": [
-    -27.80876,
-    151.36264
+    -27.83525,
+    151.44948
    ],
    "geometry": {
-    "points": [
+    "points": [],
+    "lines": [
      [
-      -27.80876,
-      151.36264
+      [
+       -27.83426,
+       151.44987
+      ],
+      [
+       -27.83429,
+       151.44985
+      ],
+      [
+       -27.83445,
+       151.44971
+      ],
+      [
+       -27.83454,
+       151.4496
+      ],
+      [
+       -27.83461,
+       151.44952
+      ],
+      [
+       -27.83468,
+       151.44944
+      ],
+      [
+       -27.83475,
+       151.44937
+      ],
+      [
+       -27.83479,
+       151.44934
+      ],
+      [
+       -27.83482,
+       151.44932
+      ],
+      [
+       -27.83485,
+       151.4493
+      ],
+      [
+       -27.83489,
+       151.4493
+      ],
+      [
+       -27.83493,
+       151.44929
+      ],
+      [
+       -27.83498,
+       151.4493
+      ],
+      [
+       -27.83502,
+       151.4493
+      ],
+      [
+       -27.83505,
+       151.44931
+      ],
+      [
+       -27.8351,
+       151.44933
+      ],
+      [
+       -27.83514,
+       151.44936
+      ],
+      [
+       -27.8352,
+       151.44942
+      ],
+      [
+       -27.83525,
+       151.44948
+      ],
+      [
+       -27.83541,
+       151.44964
+      ],
+      [
+       -27.83567,
+       151.44991
+      ],
+      [
+       -27.83571,
+       151.44993
+      ],
+      [
+       -27.83576,
+       151.44996
+      ],
+      [
+       -27.8358,
+       151.44998
+      ],
+      [
+       -27.83584,
+       151.44999
+      ],
+      [
+       -27.83591,
+       151.44999
+      ],
+      [
+       -27.83599,
+       151.45
+      ],
+      [
+       -27.83607,
+       151.45001
+      ],
+      [
+       -27.83681,
+       151.44991
+      ]
      ]
-    ],
-    "lines": []
+    ]
    }
   },
   {
@@ -799,72 +911,6 @@
     "lines": [
      [
       [
-       -27.92064,
-       151.38872
-      ],
-      [
-       -27.93766,
-       151.38607
-      ],
-      [
-       -27.93777,
-       151.38617
-      ],
-      [
-       -27.93785,
-       151.38627
-      ],
-      [
-       -27.93795,
-       151.3864
-      ],
-      [
-       -27.93816,
-       151.3868
-      ],
-      [
-       -27.9382,
-       151.38685
-      ],
-      [
-       -27.93824,
-       151.38692
-      ],
-      [
-       -27.93828,
-       151.38697
-      ],
-      [
-       -27.93834,
-       151.38701
-      ],
-      [
-       -27.93843,
-       151.38704
-      ],
-      [
-       -27.93852,
-       151.38709
-      ],
-      [
-       -27.93876,
-       151.38716
-      ],
-      [
-       -27.9389,
-       151.38719
-      ],
-      [
-       -27.96392,
-       151.39024
-      ],
-      [
-       -27.96953,
-       151.3931
-      ]
-     ],
-     [
-      [
        -27.97196,
        151.39403
       ],
@@ -1023,6 +1069,72 @@
       [
        -28.01134,
        151.39146
+      ]
+     ],
+     [
+      [
+       -27.92064,
+       151.38872
+      ],
+      [
+       -27.93766,
+       151.38607
+      ],
+      [
+       -27.93777,
+       151.38617
+      ],
+      [
+       -27.93785,
+       151.38627
+      ],
+      [
+       -27.93795,
+       151.3864
+      ],
+      [
+       -27.93816,
+       151.3868
+      ],
+      [
+       -27.9382,
+       151.38685
+      ],
+      [
+       -27.93824,
+       151.38692
+      ],
+      [
+       -27.93828,
+       151.38697
+      ],
+      [
+       -27.93834,
+       151.38701
+      ],
+      [
+       -27.93843,
+       151.38704
+      ],
+      [
+       -27.93852,
+       151.38709
+      ],
+      [
+       -27.93876,
+       151.38716
+      ],
+      [
+       -27.9389,
+       151.38719
+      ],
+      [
+       -27.96392,
+       151.39024
+      ],
+      [
+       -27.96953,
+       151.3931
       ]
      ]
     ]

@@ -539,7 +539,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.058175.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-09"
   },
   "058176": {
    "minor": 4.2,
@@ -665,7 +665,7 @@
    "datum": "AHD",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.059123.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-09"
   },
   "059125": {
    "minor": null,
@@ -4144,7 +4144,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.558044.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-09"
   },
   "558045": {
    "minor": null,
@@ -4369,7 +4369,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.558097.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-09"
   },
   "558098": {
    "minor": null,
@@ -4486,7 +4486,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.558113.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-09"
   },
   "558114": {
    "minor": null,
@@ -4666,7 +4666,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.559018.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-09"
   },
   "559020": {
    "minor": null,
@@ -4684,7 +4684,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.559023.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-09"
   },
   "559024": {
    "minor": 2.0,
@@ -4927,7 +4927,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60231/IDN60231.559066.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-09"
   },
   "559067": {
    "minor": null,
