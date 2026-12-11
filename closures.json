@@ -1,18 +1,16 @@
 {
- "generated_at": "2026-12-10T17:37:00+10:00",
- "generated_at_text": "Thu 10 Dec 2026 05:37 PM AEST",
+ "generated_at": "2026-12-11T10:39:36+10:00",
+ "generated_at_text": "Fri 11 Dec 2026 10:39 AM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "fallback",
-   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-12-10T17:34:35+10:00",
-   "errors": [
-    "api: HTTP 429"
-   ],
+   "used": "api",
+   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+   "feed_published": "2026-12-11T10:39:15+10:00",
+   "errors": [],
    "ok": true,
    "stale": false,
-   "count": 3
+   "count": 2
   },
   "NSW": {
    "feeds": [
@@ -22,7 +20,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 143
+     "features": 137
     }
    ],
    "ok": true,
@@ -50,8 +48,8 @@
   {
    "id": "out1",
    "name": "Out day 1: Westbrook → Dubbo",
-   "count": 3,
-   "closed": 1,
+   "count": 2,
+   "closed": 0,
    "partial": 2
   },
   {
@@ -97,7 +95,7 @@
    "partial": 0
   }
  ],
- "count": 3,
+ "count": 2,
  "excluded": [],
  "closures": [
   {
@@ -117,8 +115,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-19T07:37:00+10:00",
-   "last_updated": "2026-12-07T14:10:08+10:00",
-   "last_updated_text": "Mon 07 Dec 2026 02:10 PM AEST",
+   "last_updated": "2026-12-11T06:02:11+10:00",
+   "last_updated_text": "Fri 11 Dec 2026 06:02 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/842919",
@@ -147,166 +145,6 @@
    }
   },
   {
-   "id": 847620,
-   "road": "Yarramalong Road",
-   "description": "Yarramalong Weir",
-   "locality": "Tummaville",
-   "lga": "Toowoomba Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "All directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-11-14T16:00:00+10:00",
-   "last_updated": "2026-12-10T10:18:03+10:00",
-   "last_updated_text": "Thu 10 Dec 2026 10:18 AM AEST",
-   "provided_by": "Toowoomba Regional",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/847620",
-   "state": "QLD",
-   "distance_km": 6.1,
-   "days": [
-    "out1"
-   ],
-   "legs": [
-    "out"
-   ],
-   "nearest_day": "out1",
-   "leg_km": 53.0,
-   "marker": [
-    -27.83525,
-    151.44948
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.83426,
-       151.44987
-      ],
-      [
-       -27.83429,
-       151.44985
-      ],
-      [
-       -27.83445,
-       151.44971
-      ],
-      [
-       -27.83454,
-       151.4496
-      ],
-      [
-       -27.83461,
-       151.44952
-      ],
-      [
-       -27.83468,
-       151.44944
-      ],
-      [
-       -27.83475,
-       151.44937
-      ],
-      [
-       -27.83479,
-       151.44934
-      ],
-      [
-       -27.83482,
-       151.44932
-      ],
-      [
-       -27.83485,
-       151.4493
-      ],
-      [
-       -27.83489,
-       151.4493
-      ],
-      [
-       -27.83493,
-       151.44929
-      ],
-      [
-       -27.83498,
-       151.4493
-      ],
-      [
-       -27.83502,
-       151.4493
-      ],
-      [
-       -27.83505,
-       151.44931
-      ],
-      [
-       -27.8351,
-       151.44933
-      ],
-      [
-       -27.83514,
-       151.44936
-      ],
-      [
-       -27.8352,
-       151.44942
-      ],
-      [
-       -27.83525,
-       151.44948
-      ],
-      [
-       -27.83541,
-       151.44964
-      ],
-      [
-       -27.83567,
-       151.44991
-      ],
-      [
-       -27.83571,
-       151.44993
-      ],
-      [
-       -27.83576,
-       151.44996
-      ],
-      [
-       -27.8358,
-       151.44998
-      ],
-      [
-       -27.83584,
-       151.44999
-      ],
-      [
-       -27.83591,
-       151.44999
-      ],
-      [
-       -27.83599,
-       151.45
-      ],
-      [
-       -27.83607,
-       151.45001
-      ],
-      [
-       -27.83681,
-       151.44991
-      ]
-     ]
-    ]
-   }
-  },
-  {
    "id": 845491,
    "road": "Punchs Creek Road",
    "description": null,
@@ -323,8 +161,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T12:29:00+10:00",
-   "last_updated": "2026-12-10T10:18:11+10:00",
-   "last_updated_text": "Thu 10 Dec 2026 10:18 AM AEST",
+   "last_updated": "2026-12-11T06:02:16+10:00",
+   "last_updated_text": "Fri 11 Dec 2026 06:02 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845491",
