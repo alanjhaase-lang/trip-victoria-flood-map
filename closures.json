@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T03:35:47+10:00",
- "generated_at_text": "Thu 17 Dec 2026 03:35 AM AEST",
+ "generated_at": "2026-12-17T09:33:44+10:00",
+ "generated_at_text": "Thu 17 Dec 2026 09:33 AM AEST",
  "stale": false,
  "sources": {
   "QLD": {
    "used": "fallback",
    "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-12-17T03:33:45+10:00",
+   "feed_published": "2026-12-17T09:32:13+10:00",
    "errors": [
     "api: HTTP 429"
    ],
@@ -117,8 +117,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-19T07:37:00+10:00",
-   "last_updated": "2026-12-14T05:54:07+10:00",
-   "last_updated_text": "Mon 14 Dec 2026 05:54 AM AEST",
+   "last_updated": "2026-12-17T07:12:05+10:00",
+   "last_updated_text": "Thu 17 Dec 2026 07:12 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/842919",
@@ -163,8 +163,8 @@
    "information": null,
    "status": "Published",
    "start": "2026-11-30T12:29:00+10:00",
-   "last_updated": "2026-12-14T05:54:13+10:00",
-   "last_updated_text": "Mon 14 Dec 2026 05:54 AM AEST",
+   "last_updated": "2026-12-17T07:12:11+10:00",
+   "last_updated_text": "Thu 17 Dec 2026 07:12 AM AEST",
    "provided_by": "Toowoomba Regional",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/845491",
