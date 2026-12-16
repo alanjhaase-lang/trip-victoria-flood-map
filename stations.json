@@ -3703,7 +3703,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "140845",
@@ -4633,7 +4633,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "540083",
@@ -8191,7 +8191,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "540856",
@@ -8199,7 +8199,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "540857",
@@ -8218,7 +8218,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "540859",
@@ -8226,7 +8226,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "541027",
@@ -10944,7 +10944,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "557000",
@@ -11463,7 +11463,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "558058",
@@ -12794,7 +12794,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "560056",
@@ -13697,7 +13697,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "561100",
@@ -13972,18 +13972,24 @@
   {
    "station_no": "561186",
    "name": "Swamp Creek at Cessnock Road",
-   "lat": null,
-   "lon": null,
-   "source": "not_found",
-   "checked": "2026-12-10"
+   "bom_name": "Swamp Creek at Cessnock Road",
+   "awrc": null,
+   "lat": -32.7423,
+   "lon": 151.5487,
+   "source": "bom_regional_map",
+   "source_url": "https://www.bom.gov.au/nsw/flood/northwest.shtml",
+   "geocoded": false
   },
   {
    "station_no": "561187",
    "name": "Wallis Creek at Whitebridge Road",
-   "lat": null,
-   "lon": null,
-   "source": "not_found",
-   "checked": "2026-12-10"
+   "bom_name": "Wallis Creek at Whitebridge Road",
+   "awrc": null,
+   "lat": -32.873,
+   "lon": 151.4792,
+   "source": "bom_regional_map",
+   "source_url": "https://www.bom.gov.au/nsw/flood/midnorth.shtml",
+   "geocoded": false
   },
   {
    "station_no": "561190",
@@ -13991,7 +13997,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "562000",
@@ -14089,7 +14095,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "562016",
@@ -14097,7 +14103,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "563000",
@@ -15115,7 +15121,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "568140",
@@ -15744,7 +15750,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "570713",
@@ -15919,10 +15925,13 @@
   {
    "station_no": "570998",
    "name": "Cooma Back Creek at Maffra Rd",
-   "lat": null,
-   "lon": null,
-   "source": "not_found",
-   "checked": "2026-12-10"
+   "bom_name": "Cooma Back Creek at Maffra Rd",
+   "awrc": null,
+   "lat": -36.3413,
+   "lon": 149.0681,
+   "source": "bom_regional_map",
+   "source_url": "https://www.bom.gov.au/nsw/flood/southwest.shtml",
+   "geocoded": false
   },
   {
    "station_no": "572000",
@@ -18939,7 +18948,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "588020",
@@ -19127,7 +19136,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-10"
+   "checked": "2026-12-17"
   },
   {
    "station_no": "589017",
