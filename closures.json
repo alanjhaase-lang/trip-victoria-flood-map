@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-22T03:22:20+10:00",
- "generated_at_text": "Tue 22 Dec 2026 03:22 AM AEST",
+ "generated_at": "2026-12-22T09:42:39+10:00",
+ "generated_at_text": "Tue 22 Dec 2026 09:42 AM AEST",
  "stale": false,
  "sources": {
   "QLD": {
    "used": "fallback",
    "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-12-22T03:12:25+10:00",
+   "feed_published": "2026-12-22T09:39:29+10:00",
    "errors": [
     "api: HTTP 429"
    ],
    "ok": true,
    "stale": false,
-   "count": 1
+   "count": 2
   },
   "NSW": {
    "feeds": [
@@ -22,7 +22,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 112
+     "features": 119
     }
    ],
    "ok": true,
@@ -92,12 +92,12 @@
   {
    "id": "ret4",
    "name": "Return day 4: Byron Bay → Westbrook",
-   "count": 0,
+   "count": 1,
    "closed": 0,
-   "partial": 0
+   "partial": 1
   }
  ],
- "count": 1,
+ "count": 2,
  "excluded": [],
  "closures": [
   {
@@ -144,6 +144,82 @@
      ]
     ],
     "lines": []
+   }
+  },
+  {
+   "id": 850412,
+   "road": "State Route 92 / Stanmore Road",
+   "description": null,
+   "locality": "Wolffdene / Yatala",
+   "lga": "Gold Coast City / Logan City",
+   "event_type": "Flooding",
+   "event_subtype": "Long-term flooding",
+   "due_to": "Heavy rain",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "All directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-22T07:20:00+10:00",
+   "last_updated": "2026-12-22T07:22:03+10:00",
+   "last_updated_text": "Tue 22 Dec 2026 07:22 AM AEST",
+   "provided_by": "City of Gold Coast LDCC",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850412",
+   "state": "QLD",
+   "distance_km": 5.5,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2320.0,
+   "marker": [
+    -27.77507,
+    153.18683
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.77471,
+       153.18626
+      ],
+      [
+       -27.77471,
+       153.18628
+      ],
+      [
+       -27.77473,
+       153.18635
+      ],
+      [
+       -27.77481,
+       153.18646
+      ],
+      [
+       -27.77507,
+       153.18683
+      ],
+      [
+       -27.77527,
+       153.1871
+      ],
+      [
+       -27.77536,
+       153.18728
+      ],
+      [
+       -27.77536,
+       153.18729
+      ]
+     ]
+    ]
    }
   }
  ]
