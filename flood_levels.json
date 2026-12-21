@@ -926,7 +926,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60237/IDN60237.073131.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-22"
   },
   "073132": {
    "minor": 6.1,
@@ -6592,7 +6592,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60237/IDN60237.570009.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-22"
   },
   "570027": {
    "minor": null,
@@ -6610,7 +6610,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60237/IDN60237.570039.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-22"
   },
   "570062": {
    "minor": null,
@@ -6691,7 +6691,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60237/IDN60237.572000.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-22"
   },
   "572001": {
    "minor": null,
@@ -6709,7 +6709,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60237/IDN60237.572002.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-22"
   },
   "572003": {
    "minor": null,
@@ -6826,7 +6826,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60237/IDN60237.573008.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-22"
   },
   "573009": {
    "minor": null,
@@ -6880,7 +6880,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60237/IDN60237.574034.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-22"
   },
   "581000": {
    "minor": 2.1,
@@ -6979,7 +6979,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDN60237/IDN60237.582003.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-22"
   },
   "582004": {
    "minor": 3.7,
