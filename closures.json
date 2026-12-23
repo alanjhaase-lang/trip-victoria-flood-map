@@ -1,16 +1,18 @@
 {
- "generated_at": "2026-12-23T13:27:19+10:00",
- "generated_at_text": "Wed 23 Dec 2026 01:27 PM AEST",
+ "generated_at": "2026-12-23T20:37:51+10:00",
+ "generated_at_text": "Wed 23 Dec 2026 08:37 PM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "api",
-   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-   "feed_published": "2026-12-23T13:24:13+10:00",
-   "errors": [],
+   "used": "fallback",
+   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+   "feed_published": "2026-12-23T20:36:41+10:00",
+   "errors": [
+    "api: HTTP 429"
+   ],
    "ok": true,
    "stale": false,
-   "count": 2
+   "count": 3
   },
   "NSW": {
    "feeds": [
@@ -20,7 +22,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 138
+     "features": 143
     }
    ],
    "ok": true,
@@ -90,12 +92,12 @@
   {
    "id": "ret4",
    "name": "Return day 4: Byron Bay → Westbrook",
-   "count": 1,
-   "closed": 0,
+   "count": 2,
+   "closed": 1,
    "partial": 1
   }
  ],
- "count": 2,
+ "count": 3,
  "excluded": [],
  "closures": [
   {
@@ -215,6 +217,262 @@
       [
        -27.77536,
        153.18729
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 850918,
+   "road": "Lancing Street",
+   "description": "Between Grandview Rd and O'Brien Rd",
+   "locality": "Pullenvale",
+   "lga": "Brisbane City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Water over road",
+   "impact": "Road closed to through traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-23T19:18:00+10:00",
+   "last_updated": "2026-12-23T19:19:28+10:00",
+   "last_updated_text": "Wed 23 Dec 2026 07:19 PM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850918",
+   "state": "QLD",
+   "distance_km": 7.0,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2362.0,
+   "marker": [
+    -27.53642,
+    152.89113
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.53815,
+       152.88779
+      ],
+      [
+       -27.5383,
+       152.88885
+      ],
+      [
+       -27.53833,
+       152.88902
+      ],
+      [
+       -27.53835,
+       152.88921
+      ],
+      [
+       -27.53836,
+       152.88933
+      ],
+      [
+       -27.53835,
+       152.88939
+      ],
+      [
+       -27.53835,
+       152.88945
+      ],
+      [
+       -27.53831,
+       152.88957
+      ],
+      [
+       -27.53828,
+       152.88965
+      ],
+      [
+       -27.53814,
+       152.88991
+      ],
+      [
+       -27.53801,
+       152.89009
+      ],
+      [
+       -27.53794,
+       152.89019
+      ],
+      [
+       -27.5379,
+       152.89023
+      ],
+      [
+       -27.53779,
+       152.89032
+      ],
+      [
+       -27.53767,
+       152.89043
+      ],
+      [
+       -27.53739,
+       152.89065
+      ],
+      [
+       -27.53709,
+       152.89088
+      ],
+      [
+       -27.537,
+       152.89094
+      ],
+      [
+       -27.53692,
+       152.89098
+      ],
+      [
+       -27.53691,
+       152.89099
+      ],
+      [
+       -27.53688,
+       152.891
+      ],
+      [
+       -27.53686,
+       152.89101
+      ],
+      [
+       -27.53683,
+       152.89102
+      ],
+      [
+       -27.5368,
+       152.89104
+      ],
+      [
+       -27.53659,
+       152.89109
+      ],
+      [
+       -27.53642,
+       152.89113
+      ],
+      [
+       -27.53571,
+       152.89122
+      ],
+      [
+       -27.53566,
+       152.89123
+      ],
+      [
+       -27.5356,
+       152.89124
+      ],
+      [
+       -27.53558,
+       152.89125
+      ],
+      [
+       -27.53556,
+       152.89126
+      ],
+      [
+       -27.53554,
+       152.89127
+      ],
+      [
+       -27.53552,
+       152.89128
+      ],
+      [
+       -27.53548,
+       152.89131
+      ],
+      [
+       -27.53543,
+       152.89135
+      ],
+      [
+       -27.5353,
+       152.89147
+      ],
+      [
+       -27.53526,
+       152.89152
+      ],
+      [
+       -27.53511,
+       152.89172
+      ],
+      [
+       -27.53505,
+       152.89183
+      ],
+      [
+       -27.53496,
+       152.892
+      ],
+      [
+       -27.5349,
+       152.89219
+      ],
+      [
+       -27.53487,
+       152.89228
+      ],
+      [
+       -27.53476,
+       152.8927
+      ],
+      [
+       -27.53475,
+       152.89282
+      ],
+      [
+       -27.53474,
+       152.89287
+      ],
+      [
+       -27.53475,
+       152.8929
+      ],
+      [
+       -27.53476,
+       152.89296
+      ],
+      [
+       -27.53477,
+       152.893
+      ],
+      [
+       -27.53479,
+       152.89306
+      ],
+      [
+       -27.535,
+       152.89347
+      ],
+      [
+       -27.53526,
+       152.89396
+      ],
+      [
+       -27.53578,
+       152.89496
+      ],
+      [
+       -27.53618,
+       152.89573
       ]
      ]
     ]
