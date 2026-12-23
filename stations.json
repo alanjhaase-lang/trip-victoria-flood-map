@@ -3703,7 +3703,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "140845",
@@ -4633,7 +4633,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "540083",
@@ -8191,7 +8191,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "540856",
@@ -8199,7 +8199,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "540857",
@@ -8218,7 +8218,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "540859",
@@ -8226,7 +8226,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "541027",
@@ -10944,7 +10944,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "557000",
@@ -11463,7 +11463,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "558058",
@@ -12794,7 +12794,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "560056",
@@ -13697,7 +13697,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "561100",
@@ -13997,7 +13997,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "562000",
@@ -14095,7 +14095,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "562016",
@@ -14103,7 +14103,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "563000",
@@ -15118,10 +15118,13 @@
   {
    "station_no": "568101",
    "name": "Maguires Crossing",
-   "lat": null,
-   "lon": null,
-   "source": "not_found",
-   "checked": "2026-12-17"
+   "bom_name": "Maguires Crossing",
+   "awrc": null,
+   "lat": -34.4833,
+   "lon": 150.5333,
+   "source": "bom_regional_map",
+   "source_url": "https://www.bom.gov.au/nsw/flood/centralwest.shtml",
+   "geocoded": false
   },
   {
    "station_no": "568140",
@@ -15750,7 +15753,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "570713",
@@ -18945,10 +18948,13 @@
   {
    "station_no": "588019",
    "name": "Goulburn River at Molesworth",
-   "lat": null,
-   "lon": null,
-   "source": "not_found",
-   "checked": "2026-12-17"
+   "bom_name": "Goulburn River at Molesworth",
+   "awrc": null,
+   "lat": -37.1661,
+   "lon": 145.5425,
+   "source": "bom_regional_map",
+   "source_url": "https://www.bom.gov.au/nsw/flood/southwest.shtml",
+   "geocoded": false
   },
   {
    "station_no": "588020",
@@ -19136,7 +19142,7 @@
    "lat": null,
    "lon": null,
    "source": "not_found",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   {
    "station_no": "589017",

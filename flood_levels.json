@@ -944,7 +944,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67208/IDV67208.082084.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-24"
   },
   "082108": {
    "minor": null,
@@ -980,7 +980,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67208/IDV67208.082149.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-24"
   },
   "082150": {
    "minor": 2.2,
@@ -6396,6 +6396,15 @@
    "source_url": "https://www.bom.gov.au/fwo/IDN60233/IDN60233.567120.plt.shtml",
    "checked": "2026-12-20"
   },
+  "568101": {
+   "minor": null,
+   "moderate": null,
+   "major": null,
+   "datum": null,
+   "source": "bom_station_plot_page",
+   "source_url": "https://www.bom.gov.au/fwo/IDN60233/IDN60233.568101.plt.shtml",
+   "checked": "2026-12-24"
+  },
   "568140": {
    "minor": null,
    "moderate": null,
@@ -6925,7 +6934,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67208/IDV67208.581014.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-24"
   },
   "581019": {
    "minor": null,
@@ -6997,7 +7006,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67209/IDV67209.582007.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-24"
   },
   "582011": {
    "minor": 3.3,
@@ -7006,16 +7015,16 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67209/IDV67209.582011.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-24"
   },
   "582013": {
-   "minor": 2.8,
+   "minor": 2.9,
    "moderate": 3.1,
    "major": 3.3,
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67209/IDV67209.582013.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-24"
   },
   "582014": {
    "minor": 3.2,
@@ -7033,7 +7042,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67208/IDV67208.582017.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-24"
   },
   "582019": {
    "minor": null,
@@ -7051,7 +7060,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67209/IDV67209.582020.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-24"
   },
   "582021": {
    "minor": null,
@@ -8024,6 +8033,15 @@
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67208/IDV67208.588008.plt.shtml",
    "checked": "2026-12-23"
+  },
+  "588019": {
+   "minor": null,
+   "moderate": null,
+   "major": null,
+   "datum": null,
+   "source": "bom_station_plot_page",
+   "source_url": "https://www.bom.gov.au/fwo/IDV67208/IDV67208.588019.plt.shtml",
+   "checked": "2026-12-24"
   },
   "588020": {
    "minor": 2.4,
