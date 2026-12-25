@@ -1,13 +1,15 @@
 {
- "generated_at": "2026-12-25T11:47:31+10:00",
- "generated_at_text": "Fri 25 Dec 2026 11:47 AM AEST",
+ "generated_at": "2026-12-25T18:17:13+10:00",
+ "generated_at_text": "Fri 25 Dec 2026 06:17 PM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "api",
-   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-   "feed_published": "2026-12-25T11:45:25+10:00",
-   "errors": [],
+   "used": "fallback",
+   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+   "feed_published": "2026-12-25T18:12:14+10:00",
+   "errors": [
+    "api: HTTP 429"
+   ],
    "ok": true,
    "stale": false,
    "count": 2
@@ -20,7 +22,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 155
+     "features": 176
     }
    ],
    "ok": true,

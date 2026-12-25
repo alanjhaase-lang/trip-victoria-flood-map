@@ -1025,7 +1025,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.086347.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-25"
   },
   "087040": {
    "minor": 1.5,
@@ -7168,7 +7168,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.586050.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-25"
   },
   "586052": {
    "minor": null,
@@ -7213,7 +7213,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.586067.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-25"
   },
   "586078": {
    "minor": null,
@@ -7375,16 +7375,16 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.586149.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-25"
   },
   "586151": {
-   "minor": 5.5,
-   "moderate": 6.4,
-   "major": 7.0,
-   "datum": "LGH",
+   "minor": null,
+   "moderate": null,
+   "major": null,
+   "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.586151.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-25"
   },
   "586152": {
    "minor": null,
@@ -7393,7 +7393,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.586152.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-25"
   },
   "586153": {
    "minor": null,
@@ -7528,7 +7528,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.586185.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-25"
   },
   "586187": {
    "minor": null,
@@ -7726,7 +7726,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.586254.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-25"
   },
   "586257": {
    "minor": null,
