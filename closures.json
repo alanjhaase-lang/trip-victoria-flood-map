@@ -1,15 +1,13 @@
 {
- "generated_at": "2026-12-25T07:30:59+10:00",
- "generated_at_text": "Fri 25 Dec 2026 07:30 AM AEST",
+ "generated_at": "2026-12-25T11:47:31+10:00",
+ "generated_at_text": "Fri 25 Dec 2026 11:47 AM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "fallback",
-   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-12-25T07:30:28+10:00",
-   "errors": [
-    "api: HTTP 429"
-   ],
+   "used": "api",
+   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+   "feed_published": "2026-12-25T11:45:25+10:00",
+   "errors": [],
    "ok": true,
    "stale": false,
    "count": 2
@@ -18,11 +16,11 @@
    "feeds": [
     {
      "url": "https://www.livetraffic.com/traffic/hazards/flood.json",
-     "features": 1
+     "features": 6
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 143
+     "features": 155
     }
    ],
    "ok": true,
