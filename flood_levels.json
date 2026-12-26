@@ -7834,16 +7834,16 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.587000.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-27"
   },
   "587001": {
-   "minor": 3.6,
-   "moderate": 4.0,
-   "major": 4.5,
-   "datum": "LGH",
+   "minor": null,
+   "moderate": null,
+   "major": null,
+   "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.587001.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-27"
   },
   "587015": {
    "minor": 1.7,
@@ -7897,7 +7897,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.587043.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-27"
   },
   "587049": {
    "minor": null,
@@ -7906,7 +7906,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.587049.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-27"
   },
   "587054": {
    "minor": null,
@@ -7915,7 +7915,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.587054.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-27"
   },
   "587055": {
    "minor": null,
@@ -7942,7 +7942,7 @@
    "datum": "LGH",
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.587070.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-27"
   },
   "587080": {
    "minor": null,
@@ -7978,7 +7978,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.587130.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-27"
   },
   "587526": {
    "minor": null,
@@ -7996,7 +7996,7 @@
    "datum": null,
    "source": "bom_station_plot_page",
    "source_url": "https://www.bom.gov.au/fwo/IDV67204/IDV67204.587531.plt.shtml",
-   "checked": "2026-10-29"
+   "checked": "2026-12-27"
   },
   "588001": {
    "minor": null,
