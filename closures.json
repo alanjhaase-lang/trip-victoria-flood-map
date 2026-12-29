@@ -1,16 +1,18 @@
 {
- "generated_at": "2026-12-29T13:39:58+10:00",
- "generated_at_text": "Tue 29 Dec 2026 01:39 PM AEST",
+ "generated_at": "2026-12-29T21:38:00+10:00",
+ "generated_at_text": "Tue 29 Dec 2026 09:38 PM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "api",
-   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-   "feed_published": "2026-12-29T13:39:36+10:00",
-   "errors": [],
+   "used": "fallback",
+   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+   "feed_published": "2026-12-29T21:24:34+10:00",
+   "errors": [
+    "api: HTTP 429"
+   ],
    "ok": true,
    "stale": false,
-   "count": 1
+   "count": 2
   },
   "NSW": {
    "feeds": [
@@ -20,7 +22,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 115
+     "features": 113
     }
    ],
    "ok": true,
@@ -90,12 +92,12 @@
   {
    "id": "ret4",
    "name": "Return day 4: Byron Bay → Westbrook",
-   "count": 0,
+   "count": 1,
    "closed": 0,
-   "partial": 0
+   "partial": 1
   }
  ],
- "count": 1,
+ "count": 2,
  "excluded": [],
  "closures": [
   {
@@ -142,6 +144,82 @@
      ]
     ],
     "lines": []
+   }
+  },
+  {
+   "id": 851904,
+   "road": "State Route 92 / Stanmore Road",
+   "description": null,
+   "locality": "Wolffdene / Yatala",
+   "lga": "Gold Coast City / Logan City",
+   "event_type": "Flooding",
+   "event_subtype": "Long-term flooding",
+   "due_to": "Flooding of river",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-29T14:44:00+10:00",
+   "last_updated": "2026-12-29T14:48:02+10:00",
+   "last_updated_text": "Tue 29 Dec 2026 02:48 PM AEST",
+   "provided_by": "City of Gold Coast LDCC",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851904",
+   "state": "QLD",
+   "distance_km": 5.5,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2320.0,
+   "marker": [
+    -27.77507,
+    153.18683
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.77471,
+       153.18626
+      ],
+      [
+       -27.77471,
+       153.18628
+      ],
+      [
+       -27.77473,
+       153.18635
+      ],
+      [
+       -27.77481,
+       153.18646
+      ],
+      [
+       -27.77507,
+       153.18683
+      ],
+      [
+       -27.77527,
+       153.1871
+      ],
+      [
+       -27.77536,
+       153.18728
+      ],
+      [
+       -27.77536,
+       153.18729
+      ]
+     ]
+    ]
    }
   }
  ]
