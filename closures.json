@@ -1,33 +1,33 @@
 {
- "generated_at": "2026-12-31T18:44:29+10:00",
- "generated_at_text": "Thu 31 Dec 2026 06:44 PM AEST",
+ "generated_at": "2027-01-01T02:47:24+10:00",
+ "generated_at_text": "Fri 01 Jan 2027 02:47 AM AEST",
  "stale": false,
  "sources": {
   "QLD": {
    "used": "fallback",
    "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-12-31T18:42:35+10:00",
+   "feed_published": "2027-01-01T02:45:34+10:00",
    "errors": [
     "api: HTTP 429"
    ],
    "ok": true,
    "stale": false,
-   "count": 2
+   "count": 4
   },
   "NSW": {
    "feeds": [
     {
      "url": "https://www.livetraffic.com/traffic/hazards/flood.json",
-     "features": 0
+     "features": 1
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 110
+     "features": 113
     }
    ],
    "ok": true,
    "stale": false,
-   "count": 0
+   "count": 1
   },
   "VIC": {
    "ok": false,
@@ -85,19 +85,19 @@
   {
    "id": "ret3",
    "name": "Return day 3: Gosford → Byron Bay",
-   "count": 0,
+   "count": 1,
    "closed": 0,
-   "partial": 0
+   "partial": 1
   },
   {
    "id": "ret4",
    "name": "Return day 4: Byron Bay → Westbrook",
-   "count": 1,
-   "closed": 0,
-   "partial": 1
+   "count": 3,
+   "closed": 1,
+   "partial": 2
   }
  ],
- "count": 2,
+ "count": 5,
  "excluded": [],
  "closures": [
   {
@@ -141,6 +141,94 @@
      [
       -27.80713,
       151.57532
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": "nsw-299679",
+   "road": "The Lakes Way",
+   "description": "ADVERSE WEATHER Water over road at Bonvale Close",
+   "locality": "Rainbow Flat",
+   "lga": "North Coast NSW",
+   "event_type": "ADVERSE WEATHER",
+   "event_subtype": "Water over road",
+   "due_to": "Flooding",
+   "impact": "Affected",
+   "severity": "partial",
+   "advice": "Reduce your speed Never drive through floodwater",
+   "information": null,
+   "start": "2026-12-31T19:57:09+10:00",
+   "last_updated": "2027-01-01T00:47:03+10:00",
+   "last_updated_text": "Fri 01 Jan 2027 12:47 AM AEST",
+   "provided_by": "Transport for NSW",
+   "source_link": "https://www.livetraffic.com/",
+   "state": "NSW",
+   "distance_km": 0.5,
+   "days": [
+    "ret3"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret3",
+   "leg_km": 1281.0,
+   "marker": [
+    -32.01158,
+    152.47368
+   ],
+   "geometry": {
+    "points": [
+     [
+      -32.01158,
+      152.47368
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 852341,
+   "road": "Nerang Broadbeach Road",
+   "description": "Intersection with Sunshine Boulevard",
+   "locality": "Broadbeach Waters",
+   "lga": "Gold Coast City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "Lane or lanes reduced",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Westbound",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2027-01-01T01:24:00+10:00",
+   "last_updated": "2027-01-01T01:25:33+10:00",
+   "last_updated_text": "Fri 01 Jan 2027 01:25 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852341",
+   "state": "QLD",
+   "distance_km": 6.8,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2278.0,
+   "marker": [
+    -28.03524,
+    153.42441
+   ],
+   "geometry": {
+    "points": [
+     [
+      -28.03524,
+      153.42441
      ]
     ],
     "lines": []
@@ -217,6 +305,450 @@
       [
        -27.77536,
        153.18729
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 852343,
+   "road": "Paradise Road",
+   "description": "between Radius Dr and Gardens Dr",
+   "locality": "Larapinta / Willawong",
+   "lga": "Brisbane City",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "Road closed to all traffic",
+   "impact_type": "Closures",
+   "severity": "closed",
+   "direction": "Both directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2027-01-01T01:40:00+10:00",
+   "last_updated": "2027-01-01T01:41:34+10:00",
+   "last_updated_text": "Fri 01 Jan 2027 01:41 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852343",
+   "state": "QLD",
+   "distance_km": 0.5,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2347.0,
+   "marker": [
+    -27.62556,
+    153.02101
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.6378,
+       153.01518
+      ],
+      [
+       -27.63712,
+       153.01554
+      ],
+      [
+       -27.63694,
+       153.01564
+      ],
+      [
+       -27.6369,
+       153.01566
+      ],
+      [
+       -27.63687,
+       153.01568
+      ],
+      [
+       -27.63685,
+       153.0157
+      ],
+      [
+       -27.63683,
+       153.01572
+      ],
+      [
+       -27.63633,
+       153.01601
+      ],
+      [
+       -27.63617,
+       153.0161
+      ],
+      [
+       -27.6359,
+       153.01625
+      ],
+      [
+       -27.63557,
+       153.01644
+      ],
+      [
+       -27.63545,
+       153.01651
+      ],
+      [
+       -27.63474,
+       153.01695
+      ],
+      [
+       -27.63467,
+       153.01699
+      ],
+      [
+       -27.63386,
+       153.0175
+      ],
+      [
+       -27.63362,
+       153.01765
+      ],
+      [
+       -27.63353,
+       153.01771
+      ],
+      [
+       -27.63348,
+       153.01776
+      ],
+      [
+       -27.63328,
+       153.01792
+      ],
+      [
+       -27.63326,
+       153.01794
+      ],
+      [
+       -27.6327,
+       153.01851
+      ],
+      [
+       -27.63248,
+       153.01874
+      ],
+      [
+       -27.63236,
+       153.01882
+      ],
+      [
+       -27.63225,
+       153.0189
+      ],
+      [
+       -27.63213,
+       153.01899
+      ],
+      [
+       -27.63199,
+       153.01908
+      ],
+      [
+       -27.63181,
+       153.01919
+      ],
+      [
+       -27.63144,
+       153.0194
+      ],
+      [
+       -27.63129,
+       153.01949
+      ],
+      [
+       -27.63111,
+       153.0196
+      ],
+      [
+       -27.63099,
+       153.01966
+      ],
+      [
+       -27.63086,
+       153.01974
+      ],
+      [
+       -27.63085,
+       153.01975
+      ],
+      [
+       -27.63069,
+       153.01982
+      ],
+      [
+       -27.63066,
+       153.01984
+      ],
+      [
+       -27.63053,
+       153.0199
+      ],
+      [
+       -27.63051,
+       153.01991
+      ],
+      [
+       -27.63034,
+       153.01998
+      ],
+      [
+       -27.62984,
+       153.02013
+      ],
+      [
+       -27.62983,
+       153.02013
+      ],
+      [
+       -27.62904,
+       153.02034
+      ],
+      [
+       -27.62834,
+       153.02053
+      ],
+      [
+       -27.62754,
+       153.02076
+      ],
+      [
+       -27.62739,
+       153.0208
+      ],
+      [
+       -27.62717,
+       153.02086
+      ],
+      [
+       -27.62696,
+       153.02092
+      ],
+      [
+       -27.62663,
+       153.02098
+      ],
+      [
+       -27.62637,
+       153.02103
+      ],
+      [
+       -27.62615,
+       153.02104
+      ],
+      [
+       -27.62595,
+       153.02104
+      ],
+      [
+       -27.62581,
+       153.02103
+      ],
+      [
+       -27.62556,
+       153.02101
+      ],
+      [
+       -27.62537,
+       153.02099
+      ],
+      [
+       -27.62514,
+       153.02095
+      ],
+      [
+       -27.62493,
+       153.0209
+      ],
+      [
+       -27.62486,
+       153.02087
+      ],
+      [
+       -27.6248,
+       153.02085
+      ],
+      [
+       -27.62463,
+       153.0208
+      ],
+      [
+       -27.62449,
+       153.02074
+      ],
+      [
+       -27.62434,
+       153.02069
+      ],
+      [
+       -27.62411,
+       153.02064
+      ],
+      [
+       -27.62392,
+       153.0206
+      ],
+      [
+       -27.6237,
+       153.02057
+      ],
+      [
+       -27.6235,
+       153.02054
+      ],
+      [
+       -27.62334,
+       153.02054
+      ],
+      [
+       -27.62328,
+       153.02053
+      ],
+      [
+       -27.6231,
+       153.02052
+      ],
+      [
+       -27.62287,
+       153.02053
+      ],
+      [
+       -27.62261,
+       153.02056
+      ],
+      [
+       -27.6224,
+       153.02059
+      ],
+      [
+       -27.62216,
+       153.02064
+      ],
+      [
+       -27.62182,
+       153.02075
+      ],
+      [
+       -27.62157,
+       153.02085
+      ],
+      [
+       -27.62135,
+       153.02094
+      ],
+      [
+       -27.62113,
+       153.02105
+      ],
+      [
+       -27.62102,
+       153.0211
+      ],
+      [
+       -27.62099,
+       153.02111
+      ],
+      [
+       -27.62086,
+       153.02117
+      ],
+      [
+       -27.62052,
+       153.02134
+      ],
+      [
+       -27.61997,
+       153.02156
+      ],
+      [
+       -27.61896,
+       153.02197
+      ],
+      [
+       -27.61696,
+       153.02276
+      ],
+      [
+       -27.61679,
+       153.02283
+      ],
+      [
+       -27.61677,
+       153.02284
+      ],
+      [
+       -27.6166,
+       153.0229
+      ],
+      [
+       -27.61586,
+       153.02321
+      ],
+      [
+       -27.61544,
+       153.02338
+      ],
+      [
+       -27.61541,
+       153.02339
+      ],
+      [
+       -27.61531,
+       153.02343
+      ],
+      [
+       -27.61479,
+       153.02363
+      ],
+      [
+       -27.61441,
+       153.02374
+      ],
+      [
+       -27.61438,
+       153.02375
+      ],
+      [
+       -27.61424,
+       153.0238
+      ],
+      [
+       -27.61216,
+       153.02445
+      ],
+      [
+       -27.60802,
+       153.02587
+      ],
+      [
+       -27.60742,
+       153.02606
+      ],
+      [
+       -27.6071,
+       153.02613
+      ],
+      [
+       -27.60659,
+       153.02623
+      ],
+      [
+       -27.60528,
+       153.02648
+      ],
+      [
+       -27.6046,
+       153.02661
       ]
      ]
     ]
