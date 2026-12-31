@@ -1,15 +1,13 @@
 {
- "generated_at": "2026-12-31T07:17:57+10:00",
- "generated_at_text": "Thu 31 Dec 2026 07:17 AM AEST",
+ "generated_at": "2026-12-31T11:47:48+10:00",
+ "generated_at_text": "Thu 31 Dec 2026 11:47 AM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "fallback",
-   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-   "feed_published": "2026-12-31T07:04:22+10:00",
-   "errors": [
-    "api: HTTP 429"
-   ],
+   "used": "api",
+   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+   "feed_published": "2026-12-31T11:46:09+10:00",
+   "errors": [],
    "ok": true,
    "stale": false,
    "count": 2
@@ -22,7 +20,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 112
+     "features": 110
     }
    ],
    "ok": true,
@@ -98,7 +96,15 @@
   }
  ],
  "count": 2,
- "excluded": [],
+ "excluded": [
+  {
+   "id": 852202,
+   "road": "Old Laidley Forest Hill Road",
+   "locality": "Forest Hill / Laidley North",
+   "lga": "Lockyer Valley Regional",
+   "reason": "ended 2026-05-19T12:27:50+10:00"
+  }
+ ],
  "closures": [
   {
    "id": 842919,
