@@ -1,16 +1,18 @@
 {
- "generated_at": "2027-01-01T12:57:52+10:00",
- "generated_at_text": "Fri 01 Jan 2027 12:57 PM AEST",
+ "generated_at": "2027-01-01T20:37:44+10:00",
+ "generated_at_text": "Fri 01 Jan 2027 08:37 PM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "api",
-   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-   "feed_published": "2027-01-01T12:51:07+10:00",
-   "errors": [],
+   "used": "fallback",
+   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+   "feed_published": "2027-01-01T20:33:25+10:00",
+   "errors": [
+    "api: HTTP 429"
+   ],
    "ok": true,
    "stale": false,
-   "count": 2
+   "count": 5
   },
   "NSW": {
    "feeds": [
@@ -20,7 +22,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 109
+     "features": 94
     }
    ],
    "ok": true,
@@ -90,12 +92,12 @@
   {
    "id": "ret4",
    "name": "Return day 4: Byron Bay → Westbrook",
-   "count": 1,
+   "count": 4,
    "closed": 0,
-   "partial": 1
+   "partial": 4
   }
  ],
- "count": 2,
+ "count": 5,
  "excluded": [],
  "closures": [
   {
@@ -215,6 +217,166 @@
       [
        -27.77536,
        153.18729
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 852407,
+   "road": "Brightview Road / Staatz Quarry Road",
+   "description": "Road Closed - Water Over Road",
+   "locality": "Lockrose / Regency Downs",
+   "lga": "Lockyer Valley Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Long-term flooding",
+   "due_to": "Heavy rain",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "All directions",
+   "advice": "Do not drive in flood waters",
+   "information": null,
+   "status": "Published",
+   "start": "2027-01-01T08:42:00+10:00",
+   "last_updated": "2027-01-01T13:16:02+10:00",
+   "last_updated_text": "Fri 01 Jan 2027 01:16 PM AEST",
+   "provided_by": "Lockyer Valley Regional Council",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852407",
+   "state": "QLD",
+   "distance_km": 5.6,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2409.0,
+   "marker": [
+    -27.51055,
+    152.43879
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.51055,
+       152.43879
+      ],
+      [
+       -27.50753,
+       152.44476
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 852405,
+   "road": "Whites Road / Edward Street",
+   "description": "Water Over Road",
+   "locality": "Laidley",
+   "lga": "Lockyer Valley Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "All directions",
+   "advice": "Observe signage",
+   "information": null,
+   "status": "Published",
+   "start": "2027-01-01T13:09:00+10:00",
+   "last_updated": "2027-01-01T13:14:01+10:00",
+   "last_updated_text": "Fri 01 Jan 2027 01:14 PM AEST",
+   "provided_by": "Lockyer Valley Regional Council",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852405",
+   "state": "QLD",
+   "distance_km": 8.1,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2412.0,
+   "marker": [
+    -27.63692,
+    152.39773
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.6367,
+       152.39615
+      ],
+      [
+       -27.63692,
+       152.39773
+      ],
+      [
+       -27.63715,
+       152.39936
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": 852411,
+   "road": "Old Laidley Forest Hill Road",
+   "description": "Water Over Road",
+   "locality": "Forest Hill / Laidley North",
+   "lga": "Lockyer Valley Regional",
+   "event_type": "Flooding",
+   "event_subtype": "Flash flooding",
+   "due_to": "Heavy rain",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "All directions",
+   "advice": "Observe signage",
+   "information": null,
+   "status": "Published",
+   "start": "2027-01-01T13:44:00+10:00",
+   "last_updated": "2027-01-01T13:46:02+10:00",
+   "last_updated_text": "Fri 01 Jan 2027 01:46 PM AEST",
+   "provided_by": "Lockyer Valley Regional Council",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852411",
+   "state": "QLD",
+   "distance_km": 3.9,
+   "days": [
+    "ret4"
+   ],
+   "legs": [
+    "ret"
+   ],
+   "nearest_day": "ret4",
+   "leg_km": 2413.0,
+   "marker": [
+    -27.61549,
+    152.39504
+   ],
+   "geometry": {
+    "points": [],
+    "lines": [
+     [
+      [
+       -27.61549,
+       152.39504
+      ],
+      [
+       -27.58294,
+       152.36905
       ]
      ]
     ]
