@@ -1,16 +1,18 @@
 {
- "generated_at": "2027-01-02T14:45:47+10:00",
- "generated_at_text": "Sat 02 Jan 2027 02:45 PM AEST",
+ "generated_at": "2027-01-02T21:49:58+10:00",
+ "generated_at_text": "Sat 02 Jan 2027 09:49 PM AEST",
  "stale": false,
  "sources": {
   "QLD": {
-   "used": "api",
-   "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-   "feed_published": "2027-01-02T14:41:05+10:00",
-   "errors": [],
+   "used": "fallback",
+   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+   "feed_published": "2027-01-02T21:48:27+10:00",
+   "errors": [
+    "api: HTTP 429"
+   ],
    "ok": true,
    "stale": false,
-   "count": 5
+   "count": 4
   },
   "NSW": {
    "feeds": [
@@ -20,7 +22,7 @@
     },
     {
      "url": "https://www.livetraffic.com/traffic/hazards/incident.json",
-     "features": 68
+     "features": 78
     }
    ],
    "ok": true,
@@ -90,12 +92,12 @@
   {
    "id": "ret4",
    "name": "Return day 4: Byron Bay → Westbrook",
-   "count": 4,
+   "count": 3,
    "closed": 0,
-   "partial": 4
+   "partial": 3
   }
  ],
- "count": 5,
+ "count": 4,
  "excluded": [],
  "closures": [
   {
@@ -215,58 +217,6 @@
       [
        -27.77536,
        153.18729
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "id": 852407,
-   "road": "Brightview Road / Staatz Quarry Road",
-   "description": "Road Closed - Water Over Road",
-   "locality": "Lockrose / Regency Downs",
-   "lga": "Lockyer Valley Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Long-term flooding",
-   "due_to": "Heavy rain",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "All directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2027-01-01T08:42:00+10:00",
-   "last_updated": "2027-01-01T13:16:02+10:00",
-   "last_updated_text": "Fri 01 Jan 2027 01:16 PM AEST",
-   "provided_by": "Lockyer Valley Regional Council",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852407",
-   "state": "QLD",
-   "distance_km": 5.6,
-   "days": [
-    "ret4"
-   ],
-   "legs": [
-    "ret"
-   ],
-   "nearest_day": "ret4",
-   "leg_km": 2409.0,
-   "marker": [
-    -27.51055,
-    152.43879
-   ],
-   "geometry": {
-    "points": [],
-    "lines": [
-     [
-      [
-       -27.51055,
-       152.43879
-      ],
-      [
-       -27.50753,
-       152.44476
       ]
      ]
     ]
